@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="My Dear God — a peaceful place for daily prayer, Scripture, encouragement, and faith-filled resources.">
+<meta name="theme-color" content="#183d2c">
+<title>My Dear God | Faith • Prayer • Peace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--green:#183d2c;--green2:#244d38;--gold:#c29a50;--gold2:#e0c17e;--cream:#f7f0e3;--paper:#fffaf1;--ink:#30291f;--muted:#786e60;--line:#ddcba9;--shadow:0 18px 50px #20170d18}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.announcement{background:var(--green);color:#f9edcf;text-align:center;padding:10px 16px;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+header{position:sticky;top:0;z-index:20;background:#fffaf1ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}nav{max-width:1200px;margin:auto;padding:15px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font:34px "Great Vibes",cursive;color:var(--green);white-space:nowrap}.brand small{display:block;font:700 9px "DM Sans";letter-spacing:3px;color:var(--gold);text-align:center;text-transform:uppercase}.navlinks{display:flex;gap:20px;align-items:center;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase}.navlinks a:hover{color:var(--gold)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--green);color:#fff9e9;border:1px solid var(--gold);padding:13px 20px;border-radius:2px;font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase}.btn.gold{background:var(--gold);color:#20190f}.menu{display:none;background:none;border:0;color:var(--green);font-size:24px}
+.hero{max-width:1200px;margin:auto;padding:68px 24px 58px;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.eyebrow{font-size:10px;font-weight:700;letter-spacing:3px;color:var(--gold);text-transform:uppercase}.hero h1{font:clamp(44px,5vw,70px)/1.04 "Playfair Display";color:var(--green);margin:18px 0}.hero h1 em{color:#a87b34;font-weight:500}.hero p{max-width:550px;color:var(--muted);line-height:1.9;font-size:16px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.outline{background:transparent;color:var(--green);border:1px solid var(--gold)}.hero-art{min-height:475px;position:relative;overflow:hidden;border:8px solid var(--paper);outline:1px solid var(--gold);box-shadow:var(--shadow);background:radial-gradient(ellipse at 55% 28%,#fff3c7 0 8%,#e5c98f 9% 20%,transparent 46%),linear-gradient(145deg,#b8a17a,#e7d6b6 45%,#284734 46%,#102d20);border-radius:220px 220px 12px 12px}.hero-art:before{content:"";position:absolute;inset:18px;border:1px solid #e5c77e;border-radius:210px 210px 6px 6px;pointer-events:none}.lily{position:absolute;color:#fff7df;text-shadow:0 2px 8px #283b2a88;font-size:100px;filter:drop-shadow(0 5px 6px #18291e55)}.lily.one{bottom:25px;left:8%}.lily.two{bottom:80px;right:8%;font-size:76px}.art-quote{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);width:78%;background:#fffaf0ed;border:1px solid var(--gold);padding:18px;text-align:center;font:italic 18px "Playfair Display";color:var(--green)}
+.ribbon{display:inline-block;background:var(--green);color:#f8e8bd;padding:9px 25px;border:1px solid var(--gold);font:700 10px "DM Sans";letter-spacing:2px;text-transform:uppercase;box-shadow:4px 4px 0 #c29a50}
+.quick{max-width:1160px;margin:0 auto 65px;padding:0 24px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.quick article,.panel,.product{background:var(--paper);border:1px solid var(--line);box-shadow:0 8px 24px #392b1710}.quick article{padding:25px;text-align:center;position:relative}.quick article:before,.panel:before{content:"";position:absolute;inset:7px;border:1px solid #e9d9b9;pointer-events:none}.quick .symbol{font-size:26px;color:var(--gold)}h2,h3{font-family:"Playfair Display",serif;color:var(--green)}.quick h3{font-size:23px;margin:9px}.quick p{font-size:13px;line-height:1.7;color:var(--muted)}
+section.content{padding:75px 24px}.section-inner{max-width:1160px;margin:auto}.section-head{text-align:center;max-width:700px;margin:0 auto 35px}.section-head h2{font-size:clamp(32px,4vw,46px);margin:12px 0}.section-head p{font-size:14px;color:var(--muted);line-height:1.8}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.panel{position:relative;padding:30px;text-align:center}.panel p{font-size:13px;color:var(--muted);line-height:1.8}.panel .script{font:italic 19px "Playfair Display";color:var(--green)}
+.feelings-section{background:linear-gradient(135deg,#143726,#1c4933);color:#fff}.feelings-section .section-head h2{color:#fff3d8}.feelings-section .section-head p{color:#e3d9c6}.emotion-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.emotion{background:#fdf7e9;color:var(--green);border:1px solid var(--gold);padding:14px 8px;border-radius:3px;font-weight:700;font-size:12px;transition:.2s}.emotion:hover,.emotion.active{background:var(--gold2);transform:translateY(-2px)}.emotion span{display:block;font-size:23px;margin-bottom:5px}.prayer-result{margin:25px auto 0;max-width:850px;background:var(--paper);color:var(--ink);border:2px solid var(--gold);padding:32px;box-shadow:var(--shadow);display:none}.prayer-result.show{display:block}.prayer-result h3{font-size:27px;margin:0 0 12px}.prayer-result p{line-height:1.8}.prayer-result .prayer-copy{font:18px/1.9 "Playfair Display"}.result-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;justify-content:center}
+.result-actions button{border:1px solid var(--gold);background:var(--green);color:white;padding:11px 16px;font-size:11px;text-transform:uppercase;letter-spacing:1px}
+.result-actions button.secondary{background:transparent;color:var(--green)}
+.shop-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.product{padding:24px;text-align:center}
+.product-art{height:180px;background:linear-gradient(145deg,#193e2c,#315d40);display:grid;place-items:center;color:#f3d99e;font:italic 35px "Great Vibes";border:5px solid #f9edda;outline:1px solid var(--gold);margin-bottom:20px}
+.product p{font-size:13px;color:var(--muted);line-height:1.7}
+.price{font-weight:700;color:var(--green);margin:14px}
+.membership{background:#eadbbd;text-align:center}
+.membership-card{max-width:700px;margin:auto;background:var(--paper);border:1px solid var(--gold);padding:40px;box-shadow:var(--shadow)}
+.membership-card h2{font-size:40px;margin:15px}
+.membership-card .price{font:40px "Playfair Display"}
+footer{background:#102d20;color:#f5e7c8;padding:45px 24px;text-align:center}
+footer .brand{color:#f3d99e}
+footer p{font-size:12px;line-height:1.8;color:#d8c9a9}
+@media(max-width:800px){.navlinks{display:none}.menu{display:block}.hero{grid-template-columns:1fr;padding-top:40px}.hero-art{min-height:360px}.quick,.feature-grid,.shop-grid{grid-template-columns:1fr}.emotion-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:420px){.emotion-grid{grid-template-columns:repeat(2,1fr)}nav{padding:12px 15px}.hero{padding-left:18px;padding-right:18px}}
+</style>
+</head>
+<body>
+<div class="announcement">A quiet place for your heart to meet God</div>
+<header>
+<nav>
+<a class="brand" href="#">My Dear God<small>Faith • Prayer • Peace</small></a>
+<button class="menu" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</button>
+<div class="navlinks">
+<a href="#daily">Daily Faith</a><a href="#feelings">Prayer Room</a><a href="#study">Bible Study</a><a href="#shop">Shop</a>
+</div>
+<a class="nav-cta" href="#feelings">Find a Prayer</a>
+</nav>
+</header>
+
+<main>
+<section class="hero">
+<div>
+<div class="eyebrow">Welcome to My Dear God</div>
+<h1>A little more faith.<br>A little more <em>peace.</em></h1>
+<p>Take a breath. Set down what is heavy. This is your gentle reminder that you can bring every feeling, every question, and every prayer to God.</p>
+<div class="hero-actions">
+<a class="btn" href="#daily">Begin Your Day</a>
+<a class="btn outline" href="#feelings">Find a Prayer</a>
+</div>
+</div>
+<div class="hero-art">
+<div class="lily one">✿</div><div class="lily two">✿</div>
+<div class="art-quote">“Be still, and know that I am God.”<br><small>Psalm 46:10</small></div>
+</div>
+</section>
+
+<div class="quick" id="daily">
+<article><div class="symbol">✧</div><h3>Verse of the Day</h3><p>“The Lord is my strength and my shield; my heart trusts in him.”</p><strong>Psalm 28:7</strong></article>
+<article><div class="symbol">♡</div><h3>Daily Prayer</h3><p>Heavenly Father, guide my steps today. Let my words be kind, my heart be peaceful, and my faith be stronger than my fears.</p></article>
+<article><div class="symbol">✦</div><h3>Did You Know?</h3><p>The Bible is filled with reminders that God hears us when we pray, even when we do not know what to say.</p></article>
+</div>
+
+<section class="content" id="study">
+<div class="section-inner">
+<div class="section-head"><div class="eyebrow">Grow in the Word</div><h2>Make room for God's Word</h2><p>Slow down, open your Bible, and let Scripture encourage your heart.</p></div>
+<div class="feature-grid">
+<div class="panel"><h3>Bible Study</h3><p>Choose a passage, read it slowly, and reflect on what God may be teaching you.</p></div>
+<div class="panel"><h3>Names of God</h3><p>Discover the names and attributes of God throughout Scripture.</p></div>
+<div class="panel"><h3>Prayer Journal</h3><p>Write your prayers, remember your blessings, and reflect on your faith journey.</p></div>
+</div>
+</div>
+</section>
+
+<section class="content feelings-section" id="feelings">
+<div class="section-inner">
+<div class="section-head"><div class="eyebrow">Your heart is welcome here</div><h2>How are you feeling today?</h2><p>Choose what is on your heart. Find a prayer and Scripture encouragement for this moment.</p></div>
+<div class="emotion-grid" id="emotionGrid"></div>
+<div class="prayer-result" id="prayerResult" aria-live="polite">
+<div class="eyebrow" id="prayerEmotion">A Prayer for You</div>
+<h3 id="prayerTitle"></h3>
+<p class="prayer-copy" id="prayerText"></p>
+<p><strong>Scripture:</strong> <span id="prayerScripture"></span></p>
+<p id="prayerEncouragement"></p>
+<div class="result-actions">
+<button onclick="nextPrayer()">Next Prayer</button>
+<button class="secondary" onclick="savePrayer()">Save Prayer</button>
+<button class="secondary" onclick="sharePrayer()">Share Prayer</button>
+</div>
+<p id="saveMessage" aria-live="polite"></p>
+</div>
+</div>
+</section>
+
+<section class="content" id="shop">
+<div class="section-inner">
+<div class="section-head"><div class="eyebrow">Faith-filled resources</div><h2>The My Dear God Shop</h2><p>Thoughtful resources to encourage prayer, reflection, and time with God.</p></div>
+<div class="shop-grid">
+<div class="product"><div class="product-art">Dear God</div><h3>Prayer Journal</h3><p>A place to write your prayers and reflect on your walk with God.</p><div class="price">Coming Soon</div></div>
+<div class="product"><div class="product-art">Prayer &amp; Peace</div><h3>Digital Prayer Cards</h3><p>Beautiful reminders of faith and encouragement for everyday life.</p><div class="price">Coming Soon</div></div>
+<div class="product"><div class="product-art">Grow in Grace</div><h3>Bible Study Bundle</h3><p>Guided reflection pages for your personal Bible study time.</p><div class="price">Coming Soon</div></div>
+</div>
+</div>
+</section>
+
+<section class="content membership">
+<div class="membership-card">
+<div class="eyebrow">Stay encouraged</div>
+<h2>My Dear God Membership</h2>
+<p>Make space for prayer, Scripture, and faith-filled encouragement.</p>
+<div class="price">$7.99 <small>/ month</small></div>
+<p>Membership enrollment is coming soon. Payment is not active yet.</p>
+<a class="btn" href="mailto:hello@mydeargod.org">Contact Us</a>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="brand">My Dear God</div>
+<p>Faith • Prayer • Peace</p>
+<p>May your heart find comfort, your spirit find strength, and your faith continue to grow.</p>
+<p>© <span id="year"></span> My Dear God. All rights reserved.</p>
+</footer>
+
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+
+const emotions=[
+["Anxiety","♡"],["Fear","🕊️"],["Loneliness","☁️"],["Grief","🌿"],["Anger","🔥"],["Joy","☀️"],["Confusion","✧"],["Hope","🌱"],["Peace","🕊️"],["Faith","✝️"],["Sadness","💧"],["Depression","🌧️"],["Rejection","♡"],["Heartbreak","💔"],["Doubt","✧"],["Shame","🌷"],["Guilt","🕯️"],["Frustration","🍃"],["Bitterness","🌿"],["Jealousy","💚"],["Envy","✧"],["Overwhelm","🌊"],["Exhaustion","🌙"],["Hopelessness","🌅"],["Stress","🍃"],["Worry","♡"]
+];
+
+let currentEmotion="";
+let prayerList=[];
+let prayerIndex=0;
+
+const grid=document.getElementById("emotionGrid");
+emotions.forEach(([name,emoji])=>{
+ const button=document.createElement("button");
+ button.className="emotion";
+ button.innerHTML="<span>"+emoji+"</span>"+name;
+ button.onclick=()=>chooseEmotion(name,button);
+ grid.appendChild(button);
+});
+
+async function chooseEmotion(name,button){
+ currentEmotion=name;
+ document.querySelectorAll(".emotion").forEach(b=>b.classList.remove("active"));
+ button.classList.add("active");
+ try{
+  const response=await fetch("/prayers.json");
+  if(!response.ok)throw new Error("Prayer library not found");
+  const data=await response.json();
+  prayerList=data[name]||[];
+  prayerIndex=0;
+  if(!prayerList.length)throw new Error("No prayers available for this feeling yet.");
+  showPrayer();
+ }catch(error){
+  document.getElementById("prayerResult").classList.add("show");
+  document.getElementById("prayerTitle").textContent="A Prayer for "+name;
+  document.getElementById("prayerText").textContent="Heavenly Father, You know my heart and everything I am carrying. Please meet me in this moment. Give me comfort, wisdom, and strength for the next step. Help me remember that I am never beyond Your love. In Jesus' name, Amen.";
+  document.getElementById("prayerScripture").textContent="Psalm 34:18";
+  document.getElementById("prayerEncouragement").textContent="You are not alone. God is near to the brokenhearted.";
+  document.getElementById("saveMessage").textContent="Showing a sample prayer while the prayer library is being connected.";
+  document.getElementById("prayerEmotion").textContent="A Prayer for "+name;
+ }
+}
+
+function showPrayer(){
+ const p=prayerList[prayerIndex];
+ document.getElementById("prayerResult").classList.add("show");
+ document.getElementById("prayerEmotion").textContent="A Prayer for "+currentEmotion;
+ document.getElementById("prayerTitle").textContent=p.title||"A Prayer for "+currentEmotion;
+ document.getElementById("prayerText").textContent=p.prayer||"";
+ document.getElementById("prayerScripture").textContent=p.scripture||"";
+ document.getElementById("prayerEncouragement").textContent=p.encouragement||"";
+ document.getElementById("saveMessage").textContent="";
+}
+
+function nextPrayer(){
+ if(!currentEmotion)return;
+ if(prayerList.length){
+  prayerIndex=(prayerIndex+1)%prayerList.length;
+  showPrayer();
+ }else{
+  document.getElementById("saveMessage").textContent="The prayer library is not connected yet.";
+ }
+}
+
+function prayerForSharing(){
+ return document.getElementById("prayerTitle").textContent+"\n\n"+
+ document.getElementById("prayerText").textContent+"\n\nScripture: "+
+ document.getElementById("prayerScripture").textContent+"\n\n"+
+ document.getElementById("prayerEncouragement").textContent;
+}
+
+function savePrayer(){
+ try{
+  const saved=JSON.parse(localStorage.getItem("myDearGodSaved")||"[]");
+  saved.push({emotion:currentEmotion,text:prayerForSharing()});
+  localStorage.setItem("myDearGodSaved",JSON.stringify(saved));
+  document.getElementById("saveMessage").textContent="Prayer saved on this device.";
+ }catch(e){
+  document.getElementById("saveMessage").textContent="Unable to save on this device.";
+ }
+}
+
+async function sharePrayer(){
+ const text=prayerForSharing();
+ if(navigator.share){
+  try{await navigator.share({title:"My Dear God Prayer",text});}catch(e){}
+ }else if(navigator.clipboard){
+  await navigator.clipboard.writeText(text);
+  document.getElementById("saveMessage").textContent="Prayer copied. You can paste it into a message.";
+ }else{
+  document.getElementById("saveMessage").textContent="Sharing is not available in this browser.";
+ }
+}
+</script>
+</body>
+</html>
