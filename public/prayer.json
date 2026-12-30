@@ -1,210 +1,1345 @@
-{
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="MyDearGod — daily prayers, Bible verses, faith-filled encouragement, and devotional resources.">
+<title>MyDearGod | Faith. Prayer. Peace.</title>
+<style>
+:root{--ivory:#f8f3e9;--paper:#fffdf8;--green:#234633;--deep:#173526;--gold:#b58b45;--gold2:#d9c18b;--ink:#28352b;--muted:#706e62;--line:#d8c69e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+a{color:inherit;text-decoration:none}.announcement{background:var(--deep);color:#f7e9c9;text-align:center;padding:11px 16px;font:11px Arial,sans-serif;letter-spacing:2px}
+header{position:sticky;top:0;z-index:10;background:rgba(255,253,248,.97);border-bottom:1px solid var(--line)}
+nav{max-width:1160px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:30px;font-style:italic;color:var(--deep);line-height:1}.logo small{display:block;text-align:center;color:var(--gold);font:italic 12px Georgia;letter-spacing:2px;margin-top:6px}
+.navlinks{display:flex;gap:22px;font:700 11px Arial,sans-serif;letter-spacing:1px;color:var(--green)}.navlinks a:hover{color:var(--gold)}
+main{overflow:hidden}.hero{max-width:1160px;margin:auto;padding:65px 22px 55px;display:grid;grid-template-columns:1.05fr .95fr;gap:45px;align-items:center}
+.kicker{color:var(--gold);font:700 11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase}
+h1{font-size:clamp(43px,6vw,72px);line-height:1.04;font-weight:normal;color:var(--deep);margin:17px 0}h1 em{color:var(--gold)}
+.intro{font:17px/1.75 Arial,sans-serif;color:var(--muted);max-width:550px}
+.btn{display:inline-block;border:1px solid var(--gold);background:var(--green);color:#fffaf0;padding:14px 21px;font:700 11px Arial,sans-serif;letter-spacing:1.2px;text-align:center;cursor:pointer}.btn:hover{background:var(--deep)}.btn.gold{background:var(--gold)}
+.hero-card{min-height:405px;position:relative;display:flex;align-items:center;justify-content:center;padding:38px;border:7px double var(--gold);outline:1px solid var(--gold2);outline-offset:-17px;border-radius:190px 190px 12px 12px;background:radial-gradient(circle at 50% 35%,#fff8e8 0 12%,transparent 13%),linear-gradient(145deg,#d8dfcf,#aebda9 55%,#e9dec9);box-shadow:0 12px 35px #51452b18}
+.hero-card:before{content:"✦  MY DEAR GOD  ✦";position:absolute;top:38px;color:var(--green);font:11px Arial;letter-spacing:3px}.hero-card:after{content:"";position:absolute;bottom:-15px;left:18%;right:18%;height:190px;border-radius:100% 100% 8px 8px;background:linear-gradient(145deg,#345a42,#152c20);opacity:.92}
+.hero-quote{position:relative;z-index:1;margin-top:150px;padding:20px 22px;text-align:center;background:#fffdf2ed;border:1px solid var(--gold);outline:1px solid #d8c69e;outline-offset:-6px;color:var(--green);font-style:italic;line-height:1.6;max-width:280px}
+.quicklinks{max-width:1160px;margin:auto;padding:0 22px 55px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.panel,.product,.signupbox,.membershipbox{background:var(--paper);border:1px solid var(--gold2);box-shadow:0 8px 25px #51452b0c;position:relative}
+.panel:before,.product:before,.signupbox:before,.membershipbox:before{content:"";position:absolute;inset:7px;border:1px solid #b58b4538;pointer-events:none}
+.panel{padding:27px}.symbol{font-size:27px;color:var(--gold)}h2{font-size:39px;font-weight:normal;color:var(--deep);text-align:center;margin:10px 0 13px}.panel h3{color:var(--green);font-size:21px;margin:9px 0}.panel p,.section-intro{font:14px/1.7 Arial,sans-serif;color:var(--muted)}
+section.content{padding:65px 22px}.inner{max-width:1160px;margin:auto}.section-title{text-align:center;max-width:680px;margin:0 auto 34px}.section-title p{font:14px/1.7 Arial,sans-serif;color:var(--muted)}
+.shop{background:linear-gradient(180deg,#f1e8d8,#faf6ed)}.products{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.product{padding:16px;text-align:center}.cover{height:220px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:22px;border:5px double var(--gold);outline:1px solid #fff2d5;outline-offset:-12px;background:linear-gradient(145deg,#31563e,#173526);color:#fff4dc;font-size:25px;line-height:1.3;font-style:italic}
+.cover:before{content:"✦";position:absolute;top:15px;color:#e4ca91;font-size:18px}.cover:after{content:"MYDEARGOD";position:absolute;bottom:17px;font:9px Arial;letter-spacing:3px;color:#e4ca91}
+.product h3{font-size:18px;color:var(--green);margin:15px 3px 7px}.price{font:700 15px Arial;color:#9b7435;margin:0 0 14px}.product .btn{width:100%}
+.feeling-section{background:linear-gradient(135deg,var(--deep),#2e5a40);border-top:5px double var(--gold);border-bottom:5px double var(--gold);color:#fff8e9}
+.feeling-section h2{color:#fff8e9}.feeling-section .section-title p{color:#e4dac7}
+.feelings{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.feel{border:1px solid var(--gold2);background:#ffffff0b;color:#fff8e9;padding:17px;font:15px Georgia;cursor:pointer}.feel:hover{background:#ffffff20}
+.result{grid-column:1/-1;background:var(--paper);color:var(--ink);border:1px solid var(--gold);padding:24px;text-align:center;line-height:1.7}
+.signup-section{background:#f1e8d8}.signupbox{max-width:760px;margin:auto;padding:35px;text-align:center}.signupbox h2{font-size:34px}.signupbox p{font:14px/1.7 Arial;color:var(--muted)}.signupform{display:flex;gap:10px;margin-top:18px}.signupform input{flex:1;min-width:0;padding:14px;border:1px solid var(--line);background:white;font-size:15px}.smallnote{font:12px Arial;color:var(--muted);margin-top:12px}.status{font:13px Arial;color:var(--green);margin-top:12px}
+.membership{background:linear-gradient(135deg,#e7ddc9,#f8f3e9)}.membershipbox{max-width:780px;margin:auto;padding:40px;text-align:center}.membershipbox h2{font-size:38px}.benefits{display:grid;grid-template-columns:1fr 1fr;gap:12px;text-align:left;max-width:520px;margin:25px auto;font:14px Arial;color:var(--muted)}.benefits div:before{content:"✦";color:var(--gold);margin-right:9px}
+footer{background:var(--deep);border-top:5px double var(--gold);color:#f7eedb;text-align:center;padding:42px 20px}footer .logo{color:#fff8e9}footer .logo small{color:var(--gold2)}footer p{font:13px/1.7 Arial;color:#d8d0bf}
+@media(max-width:850px){.navlinks{display:none}.hero{grid-template-columns:1fr}.hero-card{min-height:330px}.products{grid-template-columns:1fr 1fr}.quicklinks{grid-template-columns:1fr 1fr}.feelings{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.products,.quicklinks,.benefits{grid-template-columns:1fr}.hero{padding-top:42px}.signupform{flex-direction:column}.membershipbox,.signupbox{padding:27px 20px}.hero-card{min-height:290px}}
+
+/* MyDearGod prayer-card visual direction */
+:root{--ivory:#f7ecd7;--paper:#fff8e9;--green:#0d3b27;--deep:#062b1c;--gold:#c18a27;--gold2:#f0d28a;--ink:#39200e;--muted:#5d5142;--line:#d9ad55}
+body{background:radial-gradient(ellipse at top,#fff8e9 0,#ead7b2 72%,#d7bd8c 100%);color:var(--ink)}
+.announcement{background:#07311f;color:#f8e4b0;border-bottom:3px double var(--gold);font-weight:bold}
+header{background:linear-gradient(90deg,#032719,#145235 50%,#032719);border-bottom:5px double var(--gold);box-shadow:0 6px 20px #38230e55}
+header:before{content:'✿  ❧  ✧  WHITE LILIES  ✧  ❧  ✿';display:block;text-align:center;padding:12px 8px 0;color:#f6df9f;font-size:14px;letter-spacing:5px}
+nav{max-width:1320px;padding:20px 22px;flex-wrap:wrap;justify-content:center}
+.logo{font-size:clamp(38px,5vw,66px);color:#fbe6a8;text-shadow:2px 3px 4px #000;letter-spacing:-1px}.logo small{color:#fff0c7;font:700 12px Georgia;letter-spacing:5px}
+.navlinks{display:flex;justify-content:center;flex-wrap:wrap;gap:0;width:100%;font:700 14px Georgia;color:#fff4d4;letter-spacing:0}
+.navlinks a{padding:12px 15px;border:1px solid #c99537;background:linear-gradient(#174c30,#062b1c);text-shadow:1px 1px #000}.navlinks a:hover{background:#95691e;color:#fff8e8}
+.hero{max-width:1320px;padding:24px 22px 30px;gap:18px;grid-template-columns:1fr 1fr}
+.hero>div:first-child{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-height:340px;padding:34px;border:7px double var(--gold);outline:1px solid #f6dc9c;outline-offset:-16px;border-radius:16px;background:linear-gradient(145deg,#0b3c27,#1a6540 55%,#082b1d);color:#fff0c8;box-shadow:0 8px 24px #4b2c1050}
+.hero>div:first-child .kicker{color:#f4d78f}.hero h1{color:#fff0c8;font-style:italic;text-shadow:2px 3px 4px #000}.hero h1 em{color:#f4ce70}.hero .intro{color:#fff4dc}.hero-card{min-height:340px;border:8px double var(--gold);outline:2px solid #fff0c7;outline-offset:-18px;border-radius:16px;background:radial-gradient(circle at 50% 15%,#fff0b9,#d8a94e 30%,#235238 72%,#0a2d1e);box-shadow:0 8px 24px #4b2c1050}
+.hero-card:before{content:'✝  MY DEAR GOD  ✝';color:#fff0c7}.hero-card:after{background:linear-gradient(145deg,#174a30,#062719)}
+.hero-quote{border:4px double var(--gold);outline:1px solid var(--gold2);outline-offset:-10px;background:#fff7e8;color:#3c220e;font-size:18px}
+.quicklinks{max-width:1320px;gap:16px}.panel,.product,.signupbox,.membershipbox{background:linear-gradient(145deg,#fff9eb,#f4e4c2);border:5px double var(--gold);outline:1px solid #fff1c9;outline-offset:-12px;box-shadow:0 7px 18px #51330e30}.panel{padding:30px 24px;text-align:center}.panel h3{font-style:italic;font-size:28px;color:#48270f}.panel p{font-family:Georgia,serif;color:#3f3021;font-size:16px}.symbol{font-size:35px;color:#b98220}
+h2{color:#45250f;font-style:italic}.section-title p{font-family:Georgia,serif;color:#574634;font-size:16px}.content{position:relative}.shop,.signup-section,.membership{background:linear-gradient(135deg,#ead8b5,#fff8e9 50%,#e6d0a5)}
+.product{padding:20px}.cover{border:6px double var(--gold);outline:1px solid #fff0c7;outline-offset:-13px;background:linear-gradient(145deg,#174d31,#062b1c);font-size:26px}
+.btn{border:3px double #f6d98f;border-radius:30px;background:linear-gradient(#155536,#052b1c);box-shadow:0 3px 7px #0004;font:700 13px Georgia;letter-spacing:.3px}.btn.gold{background:linear-gradient(#d3a342,#8c5d15);color:#fff9e8}
+.feeling-section{background:linear-gradient(135deg,#062b1c,#155337);border-top:6px double var(--gold);border-bottom:6px double var(--gold)}.feeling-section h2{color:#fff0c7}.feel{border:3px double var(--gold);background:linear-gradient(#fff8e9,#ead6ad);color:#173b27;font-weight:bold;border-radius:8px;box-shadow:0 3px 8px #0003}.feel:hover{background:#f4d58b}.result{border:6px double var(--gold);outline:1px solid #fff0c7;outline-offset:-14px;background:#fff8e9;padding:32px;color:#39200e}
+footer{background:linear-gradient(90deg,#032719,#145235,#032719);border-top:6px double var(--gold)}
+@media(max-width:850px){.hero{grid-template-columns:1fr}.hero>div:first-child{min-height:260px}.navlinks{display:flex}}
+
+</style>
+</head>
+<body>
+<div class="announcement">A PEACEFUL SPACE TO GROW IN FAITH &amp; ENCOURAGE YOUR HEART</div>
+<header><nav>
+<a class="logo" href="#">MyDearGod<small>FAITH · PRAYER · PEACE</small></a>
+<div class="navlinks"><a href="#home">⌂ HOME</a><a href="#prayer">♧ PRAYERS</a><a href="#verse">▤ VERSES</a><a href="#did-you-know">✧ DID YOU KNOW?</a><a href="#bible-study">✝ BIBLE STUDY</a><a href="#names-of-god">♛ NAMES OF GOD</a><a href="#prayer-cards">▧ PRAYER CARDS</a><a href="#shop">🛒 SHOP</a><a href="#membership">♟ MEMBERSHIP</a></div>
+</nav></header>
+<main id="home">
+<section class="hero">
+<div><div class="kicker">A moment with God</div><h1>Faith for today.<br><em>Peace for your soul.</em></h1>
+<p class="intro">A quiet place to pause, pray, and remember that God is with you through every season. Find daily encouragement, Scripture, and faith-filled resources for your journey.</p>
+<a class="btn" href="#prayer">PAUSE &amp; PRAY</a></div>
+<div class="hero-card"><div class="hero-quote">“Be still, and know that I am God.”<br><strong>— Psalm 46:10</strong></div></div>
+</section>
+<div class="quicklinks" id="verse">
+<article class="panel"><div class="symbol">✧</div><h3>Verse of the Day</h3><p id="verseText">“Be still, and know that I am God.”</p><strong id="verseRef">Psalm 46:10</strong></article>
+<article class="panel" id="prayer"><div class="symbol">♡</div><h3>A Daily Prayer</h3><p>Dear God, quiet my heart, steady my steps, and help me trust You with what I cannot control. Let Your peace guide me today. Amen.</p></article>
+<article class="panel"><div class="symbol">✦</div><h3>God Is With You</h3><p>No matter what today holds, you do not have to walk through it alone. Take a breath and make room for His peace.</p></article>
+</div>
+<section class="content" id="did-you-know"><div class="inner"><div class="section-title"><div class="kicker">A little more from God’s Word</div><h2>Did You Know?</h2><p>The word “Selah,” found throughout the Psalms, is commonly understood as a musical or reflective pause. Take a moment to pause and consider what God is showing you.</p><strong>Psalm 3:4, 8</strong></div></div></section>
+<section class="content" id="bible-study"><div class="inner section-title"><div class="kicker">Grow in the Word</div><h2>Bible Study</h2><p>Explore Scripture, deepen understanding, and make room for reflection and prayer.</p></div></section>
+<section class="content" id="prayer-cards"><div class="inner section-title"><div class="kicker">Carry encouragement with you</div><h2>Prayer Cards</h2><p>Faith-filled words of prayer and encouragement for every season.</p></div></section>
+<section class="content shop" id="shop"><div class="inner">
+<div class="section-title"><div class="kicker">The MyDearGod collection</div><h2>Faith-filled resources</h2><p>Thoughtfully created digital resources to encourage your walk with God, one page and one prayer at a time.</p></div>
+<div class="products">
+<article class="product"><div class="cover">Printable<br>Prayer Journal</div><h3>Printable Prayer Journal</h3><p class="price">$9.99</p><a class="btn" href="#checkout-note">PURCHASE</a></article>
+<article class="product"><div class="cover">30 Days<br>of Prayers</div><h3>30 Days of Prayers</h3><p class="price">$7.99</p><a class="btn" href="#checkout-note">PURCHASE</a></article>
+<article class="product"><div class="cover">Bible Verse<br>Wall Art</div><h3>Bible Verse Wall Art</h3><p class="price">$4.99</p><a class="btn" href="#checkout-note">PURCHASE</a></article>
+<article class="product"><div class="cover">Daily<br>Devotional Journal</div><h3>Daily Devotional Journal</h3><p class="price">$12.99</p><a class="btn" href="#checkout-note">PURCHASE</a></article>
+</div>
+<p id="checkout-note" class="smallnote" style="text-align:center;margin-top:20px">Secure checkout links will be connected before these purchase buttons go live.</p>
+</div></section>
+<section class="content feeling-section" id="feeling"><div class="inner">
+<div class="section-title"><div class="kicker">A prayer for this moment</div><h2>How are you feeling today?</h2><p>Choose a feeling and take a moment to receive a Scripture and prayer.</p></div>
+<div class="feelings">
+<button class="feel" onclick="showFeeling('Anxiety')">Anxiety</button><button class="feel" onclick="showFeeling('Fear')">Fear</button><button class="feel" onclick="showFeeling('Loneliness')">Loneliness</button><button class="feel" onclick="showFeeling('Grief')">Grief</button><button class="feel" onclick="showFeeling('Anger')">Anger</button><button class="feel" onclick="showFeeling('Joy')">Joy</button><button class="feel" onclick="showFeeling('Confusion')">Confusion</button><button class="feel" onclick="showFeeling('Hope')">Hope</button><button class="feel" onclick="showFeeling('Peace')">Peace</button><button class="feel" onclick="showFeeling('Faith')">Faith</button><button class="feel" onclick="showFeeling('Sadness')">Sadness</button><button class="feel" onclick="showFeeling('Depression')">Depression</button><button class="feel" onclick="showFeeling('Rejection')">Rejection</button><button class="feel" onclick="showFeeling('Heartbreak')">Heartbreak</button><button class="feel" onclick="showFeeling('Doubt')">Doubt</button><button class="feel" onclick="showFeeling('Shame')">Shame</button><button class="feel" onclick="showFeeling('Guilt')">Guilt</button><button class="feel" onclick="showFeeling('Frustration')">Frustration</button><button class="feel" onclick="showFeeling('Bitterness')">Bitterness</button><button class="feel" onclick="showFeeling('Jealousy')">Jealousy</button><button class="feel" onclick="showFeeling('Envy')">Envy</button><button class="feel" onclick="showFeeling('Overwhelm')">Overwhelm</button><button class="feel" onclick="showFeeling('Exhaustion')">Exhaustion</button><button class="feel" onclick="showFeeling('Hopelessness')">Hopelessness</button><button class="feel" onclick="showFeeling('Stress')">Stress</button><button class="feel" onclick="showFeeling('Worry')">Worry</button>
+<div id="feelingResult" class="result" hidden></div>
+</div></div></section>
+<section class="content signup-section" id="free-journal"><div class="inner">
+<div class="signupbox"><div class="kicker">A free gift for you</div><h2>Your free prayer journal</h2><p>Receive the Dear God 30-page prayer journal. Download it instantly, and you can also request an email copy when email delivery is connected.</p>
+<a class="btn gold" href="Dear_God_30_Page_Prayer_Journal.pdf" download>DOWNLOAD FREE JOURNAL</a>
+<form class="signupform" onsubmit="requestEmailCopy(event)"><input type="email" name="email" placeholder="Your email address" aria-label="Email address" required><button class="btn" type="submit">EMAIL ME A COPY</button></form>
+<div class="status" id="emailStatus" aria-live="polite"></div><div class="smallnote">Your instant download is available above. Email delivery will be activated once the email service is connected.</div>
+</div></div></section>
+<section class="content membership" id="membership"><div class="inner"><div class="membershipbox"><div class="kicker">The Faith Circle</div><h2>Grow deeper in your walk with God</h2><p class="section-intro">A growing community of encouragement, prayer, and faith-filled resources.</p>
+<div class="benefits"><div>Daily prayers and devotionals</div><div>Exclusive Bible studies</div><div>Printable resources</div><div>Members-only encouragement</div><div>Early access to new products</div><div>Cancel anytime</div></div>
+<h2 style="font-size:25px;color:var(--gold)">$7.99 / month</h2><a class="btn gold" href="#checkout-note">JOIN THE FAITH CIRCLE</a><p class="smallnote">Membership checkout will be connected before launch.</p>
+</div></div></section>
+
+<section class="content" id="names-of-god"><div class="inner"><div class="section-title"><div class="kicker">Know Him more deeply</div><h2>Names of God</h2><p>Explore the names of God, the meaning behind each name, and the promises and character revealed in Scripture.</p></div><div class="products names-grid">
+<article class="product"><div class="cover">Elohim</div><h3>God, the Creator</h3><p class="price">Genesis 1:1</p><p>Discover the meaning of this name and what it reveals about God.</p></article><article class="product"><div class="cover">Yahweh</div><h3>The LORD</h3><p class="price">Exodus 3:14–15</p><p>Discover the meaning of this name and what it reveals about God.</p></article><article class="product"><div class="cover">Adonai</div><h3>Lord and Master</h3><p class="price">Psalm 8:1</p><p>Discover the meaning of this name and what it reveals about God.</p></article><article class="product"><div class="cover">El Shaddai</div><h3>God Almighty</h3><p class="price">Genesis 17:1</p><p>Discover the meaning of this name and what it reveals about God.</p></article><article class="product"><div class="cover">El Roi</div><h3>The God Who Sees Me</h3><p class="price">Genesis 16:13</p><p>Discover the meaning of this name and what it reveals about God.</p></article><article class="product"><div class="cover">Jehovah Jireh</div><h3>The LORD Will Provide</h3><p class="price">Genesis 22:14</p><p>Discover the meaning of this name and what it reveals about God.</p></article><article class="product"><div class="cover">Jehovah Rapha</div><h3>The LORD Who Heals</h3><p class="price">Exodus 15:26</p><p>Discover the meaning of this name and what it reveals about God.</p></article><article class="product"><div class="cover">Jehovah Shalom</div><h3>The LORD Is Peace</h3><p class="price">Judges 6:24</p><p>Discover the meaning of this name and what it reveals about God.</p></article><article class="product"><div class="cover">Jehovah Nissi</div><h3>The LORD Is My Banner</h3><p class="price">Exodus 17:15</p><p>Discover the meaning of this name and what it reveals about God.</p></article><article class="product"><div class="cover">Jehovah Rohi</div><h3>The LORD Is My Shepherd</h3><p class="price">Psalm 23:1</p><p>Discover the meaning of this name and what it reveals about God.</p></article><article class="product"><div class="cover">Immanuel</div><h3>God With Us</h3><p class="price">Matthew 1:23</p><p>Discover the meaning of this name and what it reveals about God.</p></article><article class="product"><div class="cover">Abba</div><h3>Father</h3><p class="price">Romans 8:15</p><p>Discover the meaning of this name and what it reveals about God.</p></article></div></div></section>
+</main>
+<footer><div class="logo">MyDearGod<small>FAITH · PRAYER · PEACE</small></div><p>Helping you grow closer to God — one prayer, one verse, one day at a time.</p><p>© 2026 MyDearGod. All rights reserved.</p></footer>
+<script>
+const prayers={
   "Anxiety": [
     {
-      "title": "A Prayer for an Anxious Heart",
-      "prayer": "Heavenly Father, quiet the thoughts racing through my mind. Help me release what I cannot control and trust You with what lies ahead. Replace my fear with Your peace. In Jesus' name, Amen.",
-      "scripture": "Philippians 4:6-7",
-      "encouragement": "You do not have to carry tomorrow today. God is with you."
+      "scripture": "Philippians 4:6–7",
+      "prayer": "Dear God, meet me honestly in anxious thoughts. Help me release uncertainty one piece at a time and receive Your peace. Let peace shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "1 Peter 5:7",
+      "prayer": "Heavenly Father, I bring You anxious thoughts without pretending I am fine. Teach me to pause, breathe, and remember that Your presence is with me in this moment. When uncertainty feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 23:1",
+      "prayer": "Lord, You already know how deeply I am feeling anxious thoughts; help me bring it into Your light. Give me wisdom to know what I can change, humility to accept what I cannot, and strength for the difference. Give me a heart that can receive peace without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Philippians 4:6–7",
+      "prayer": "Father, when anxious thoughts fills my thoughts, draw my attention back to Your steady presence. Remind me that I do not have to solve everything today; show me the next right step. Let peace shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "1 Peter 5:7",
+      "prayer": "God of compassion, hold me gently as I work through anxious thoughts. Quiet the harsh words I say to myself and replace them with truth shaped by Your love. When uncertainty feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 46:10",
+      "prayer": "Faithful God, I do not want anxious thoughts to have the final word over my day. Surround me with safe, caring people, and help me reach out rather than carry this alone. Give me a heart that can receive peace without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Philippians 4:6–7",
+      "prayer": "Lord Jesus, walk beside me while I face anxious thoughts and show me the next faithful step. Help me notice the small signs of Your care that I might otherwise overlook. Let peace shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "1 Peter 5:7",
+      "prayer": "Father, give me room to name anxious thoughts and the courage to receive Your help. Keep my heart tender without leaving me without boundaries, discernment, or courage. When uncertainty feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Isaiah 26:3",
+      "prayer": "God, when I feel surrounded by anxious thoughts, remind me that I am not beyond Your care. Let Your Word steady my thoughts and help me respond with patience instead of panic. Give me a heart that can receive peace without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Philippians 4:6–7",
+      "prayer": "Gracious Lord, I place anxious thoughts before You and ask You to guide my response. Renew my strength for today and teach me to accept rest as a gift, not a failure. Let peace shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "1 Peter 5:7",
+      "prayer": "Dear God, meet me honestly in anxious thoughts. Help me be honest about what hurts while still making room for healing and hope. When uncertainty feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Romans 15:13",
+      "prayer": "Heavenly Father, I bring You anxious thoughts without pretending I am fine. Guide my choices so that my next action reflects wisdom, kindness, and trust. Give me a heart that can receive peace without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Philippians 4:6–7",
+      "prayer": "Lord, You already know how deeply I am feeling anxious thoughts; help me bring it into Your light. When my thoughts begin to race, bring me back to what is true and what is in front of me. Let peace shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "1 Peter 5:7",
+      "prayer": "Father, when anxious thoughts fills my thoughts, draw my attention back to Your steady presence. Help me receive the support You provide and give me courage to ask for what I need. When uncertainty feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "God of compassion, hold me gently as I work through anxious thoughts. Guard my heart from comparison and help me honor the path You are growing in me. Give me a heart that can receive peace without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Philippians 4:6–7",
+      "prayer": "Faithful God, I do not want anxious thoughts to have the final word over my day. Give me patience with the process and grace for myself while I learn and grow. Let peace shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "1 Peter 5:7",
+      "prayer": "Lord Jesus, walk beside me while I face anxious thoughts and show me the next faithful step. Help me lay down burdens that were never mine to carry and focus on what matters most. When uncertainty feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Proverbs 3:5–6",
+      "prayer": "Father, give me room to name anxious thoughts and the courage to receive Your help. Let this difficult feeling become a place where I meet Your compassion, not a reason to give up. Give me a heart that can receive peace without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Philippians 4:6–7",
+      "prayer": "God, when I feel surrounded by anxious thoughts, remind me that I am not beyond Your care. Remind me of the promises in Scripture and help me hold them close throughout this day. Let peace shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "1 Peter 5:7",
+      "prayer": "Gracious Lord, I place anxious thoughts before You and ask You to guide my response. Lead me toward a response that brings life, clarity, and peace to the people around me. When uncertainty feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Matthew 11:28",
+      "prayer": "Dear God, meet me honestly in anxious thoughts. Help me release uncertainty one piece at a time and receive Your peace. Give me a heart that can receive peace without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Philippians 4:6–7",
+      "prayer": "Heavenly Father, I bring You anxious thoughts without pretending I am fine. Teach me to pause, breathe, and remember that Your presence is with me in this moment. Let peace shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "1 Peter 5:7",
+      "prayer": "Lord, You already know how deeply I am feeling anxious thoughts; help me bring it into Your light. Give me wisdom to know what I can change, humility to accept what I cannot, and strength for the difference. When uncertainty feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "2 Corinthians 12:9",
+      "prayer": "Father, when anxious thoughts fills my thoughts, draw my attention back to Your steady presence. Remind me that I do not have to solve everything today; show me the next right step. Give me a heart that can receive peace without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Philippians 4:6–7",
+      "prayer": "God of compassion, hold me gently as I work through anxious thoughts. Quiet the harsh words I say to myself and replace them with truth shaped by Your love. Let peace shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "1 Peter 5:7",
+      "prayer": "Faithful God, I do not want anxious thoughts to have the final word over my day. Surround me with safe, caring people, and help me reach out rather than carry this alone. When uncertainty feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 121:1–2",
+      "prayer": "Lord Jesus, walk beside me while I face anxious thoughts and show me the next faithful step. Help me notice the small signs of Your care that I might otherwise overlook. Give me a heart that can receive peace without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Philippians 4:6–7",
+      "prayer": "Father, give me room to name anxious thoughts and the courage to receive Your help. Keep my heart tender without leaving me without boundaries, discernment, or courage. Let peace shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "1 Peter 5:7",
+      "prayer": "God, when I feel surrounded by anxious thoughts, remind me that I am not beyond Your care. Let Your Word steady my thoughts and help me respond with patience instead of panic. When uncertainty feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "John 14:27",
+      "prayer": "Gracious Lord, I place anxious thoughts before You and ask You to guide my response. Renew my strength for today and teach me to accept rest as a gift, not a failure. Give me a heart that can receive peace without rushing the work You are doing in me. I place this day in Your hands. Amen."
     }
   ],
   "Fear": [
     {
-      "title": "A Prayer for Courage",
-      "prayer": "Lord, when fear tries to take hold of me, remind me that You are beside me. Give me courage to face what is ahead and confidence in Your unfailing love. Amen.",
       "scripture": "Isaiah 41:10",
-      "encouragement": "God's presence is greater than what you fear."
+      "prayer": "Dear God, meet me honestly in fear. Help me release what lies ahead one piece at a time and receive Your courage. Let courage shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 56:3",
+      "prayer": "Heavenly Father, I bring You fear without pretending I am fine. Teach me to pause, breathe, and remember that Your presence is with me in this moment. When what lies ahead feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 23:1",
+      "prayer": "Lord, You already know how deeply I am feeling fear; help me bring it into Your light. Give me wisdom to know what I can change, humility to accept what I cannot, and strength for the difference. Give me a heart that can receive courage without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Isaiah 41:10",
+      "prayer": "Father, when fear fills my thoughts, draw my attention back to Your steady presence. Remind me that I do not have to solve everything today; show me the next right step. Let courage shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 56:3",
+      "prayer": "God of compassion, hold me gently as I work through fear. Quiet the harsh words I say to myself and replace them with truth shaped by Your love. When what lies ahead feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 46:10",
+      "prayer": "Faithful God, I do not want fear to have the final word over my day. Surround me with safe, caring people, and help me reach out rather than carry this alone. Give me a heart that can receive courage without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Isaiah 41:10",
+      "prayer": "Lord Jesus, walk beside me while I face fear and show me the next faithful step. Help me notice the small signs of Your care that I might otherwise overlook. Let courage shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 56:3",
+      "prayer": "Father, give me room to name fear and the courage to receive Your help. Keep my heart tender without leaving me without boundaries, discernment, or courage. When what lies ahead feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Isaiah 26:3",
+      "prayer": "God, when I feel surrounded by fear, remind me that I am not beyond Your care. Let Your Word steady my thoughts and help me respond with patience instead of panic. Give me a heart that can receive courage without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Isaiah 41:10",
+      "prayer": "Gracious Lord, I place fear before You and ask You to guide my response. Renew my strength for today and teach me to accept rest as a gift, not a failure. Let courage shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 56:3",
+      "prayer": "Dear God, meet me honestly in fear. Help me be honest about what hurts while still making room for healing and hope. When what lies ahead feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Romans 15:13",
+      "prayer": "Heavenly Father, I bring You fear without pretending I am fine. Guide my choices so that my next action reflects wisdom, kindness, and trust. Give me a heart that can receive courage without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Isaiah 41:10",
+      "prayer": "Lord, You already know how deeply I am feeling fear; help me bring it into Your light. When my thoughts begin to race, bring me back to what is true and what is in front of me. Let courage shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 56:3",
+      "prayer": "Father, when fear fills my thoughts, draw my attention back to Your steady presence. Help me receive the support You provide and give me courage to ask for what I need. When what lies ahead feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "God of compassion, hold me gently as I work through fear. Guard my heart from comparison and help me honor the path You are growing in me. Give me a heart that can receive courage without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Isaiah 41:10",
+      "prayer": "Faithful God, I do not want fear to have the final word over my day. Give me patience with the process and grace for myself while I learn and grow. Let courage shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 56:3",
+      "prayer": "Lord Jesus, walk beside me while I face fear and show me the next faithful step. Help me lay down burdens that were never mine to carry and focus on what matters most. When what lies ahead feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Proverbs 3:5–6",
+      "prayer": "Father, give me room to name fear and the courage to receive Your help. Let this difficult feeling become a place where I meet Your compassion, not a reason to give up. Give me a heart that can receive courage without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Isaiah 41:10",
+      "prayer": "God, when I feel surrounded by fear, remind me that I am not beyond Your care. Remind me of the promises in Scripture and help me hold them close throughout this day. Let courage shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 56:3",
+      "prayer": "Gracious Lord, I place fear before You and ask You to guide my response. Lead me toward a response that brings life, clarity, and peace to the people around me. When what lies ahead feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Matthew 11:28",
+      "prayer": "Dear God, meet me honestly in fear. Help me release what lies ahead one piece at a time and receive Your courage. Give me a heart that can receive courage without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Isaiah 41:10",
+      "prayer": "Heavenly Father, I bring You fear without pretending I am fine. Teach me to pause, breathe, and remember that Your presence is with me in this moment. Let courage shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 56:3",
+      "prayer": "Lord, You already know how deeply I am feeling fear; help me bring it into Your light. Give me wisdom to know what I can change, humility to accept what I cannot, and strength for the difference. When what lies ahead feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "2 Corinthians 12:9",
+      "prayer": "Father, when fear fills my thoughts, draw my attention back to Your steady presence. Remind me that I do not have to solve everything today; show me the next right step. Give me a heart that can receive courage without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Isaiah 41:10",
+      "prayer": "God of compassion, hold me gently as I work through fear. Quiet the harsh words I say to myself and replace them with truth shaped by Your love. Let courage shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 56:3",
+      "prayer": "Faithful God, I do not want fear to have the final word over my day. Surround me with safe, caring people, and help me reach out rather than carry this alone. When what lies ahead feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 121:1–2",
+      "prayer": "Lord Jesus, walk beside me while I face fear and show me the next faithful step. Help me notice the small signs of Your care that I might otherwise overlook. Give me a heart that can receive courage without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Isaiah 41:10",
+      "prayer": "Father, give me room to name fear and the courage to receive Your help. Keep my heart tender without leaving me without boundaries, discernment, or courage. Let courage shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 56:3",
+      "prayer": "God, when I feel surrounded by fear, remind me that I am not beyond Your care. Let Your Word steady my thoughts and help me respond with patience instead of panic. When what lies ahead feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "John 14:27",
+      "prayer": "Gracious Lord, I place fear before You and ask You to guide my response. Renew my strength for today and teach me to accept rest as a gift, not a failure. Give me a heart that can receive courage without rushing the work You are doing in me. I place this day in Your hands. Amen."
     }
   ],
   "Loneliness": [
     {
-      "title": "A Prayer When I Feel Alone",
-      "prayer": "Father, when the silence feels heavy, remind me that I am never forgotten by You. Comfort my heart and surround me with Your love. Help me recognize the people You place in my life. Amen.",
       "scripture": "Deuteronomy 31:8",
-      "encouragement": "You are seen, loved, and never forgotten by God."
+      "prayer": "Dear God, meet me honestly in loneliness. Help me release feeling unseen one piece at a time and receive Your belonging. Let belonging shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "Heavenly Father, I bring You loneliness without pretending I am fine. Teach me to pause, breathe, and remember that Your presence is with me in this moment. When feeling unseen feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 23:1",
+      "prayer": "Lord, You already know how deeply I am feeling loneliness; help me bring it into Your light. Give me wisdom to know what I can change, humility to accept what I cannot, and strength for the difference. Give me a heart that can receive belonging without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Deuteronomy 31:8",
+      "prayer": "Father, when loneliness fills my thoughts, draw my attention back to Your steady presence. Remind me that I do not have to solve everything today; show me the next right step. Let belonging shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "God of compassion, hold me gently as I work through loneliness. Quiet the harsh words I say to myself and replace them with truth shaped by Your love. When feeling unseen feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 46:10",
+      "prayer": "Faithful God, I do not want loneliness to have the final word over my day. Surround me with safe, caring people, and help me reach out rather than carry this alone. Give me a heart that can receive belonging without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Deuteronomy 31:8",
+      "prayer": "Lord Jesus, walk beside me while I face loneliness and show me the next faithful step. Help me notice the small signs of Your care that I might otherwise overlook. Let belonging shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "Father, give me room to name loneliness and the courage to receive Your help. Keep my heart tender without leaving me without boundaries, discernment, or courage. When feeling unseen feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Isaiah 26:3",
+      "prayer": "God, when I feel surrounded by loneliness, remind me that I am not beyond Your care. Let Your Word steady my thoughts and help me respond with patience instead of panic. Give me a heart that can receive belonging without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Deuteronomy 31:8",
+      "prayer": "Gracious Lord, I place loneliness before You and ask You to guide my response. Renew my strength for today and teach me to accept rest as a gift, not a failure. Let belonging shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "Dear God, meet me honestly in loneliness. Help me be honest about what hurts while still making room for healing and hope. When feeling unseen feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Romans 15:13",
+      "prayer": "Heavenly Father, I bring You loneliness without pretending I am fine. Guide my choices so that my next action reflects wisdom, kindness, and trust. Give me a heart that can receive belonging without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Deuteronomy 31:8",
+      "prayer": "Lord, You already know how deeply I am feeling loneliness; help me bring it into Your light. When my thoughts begin to race, bring me back to what is true and what is in front of me. Let belonging shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "Father, when loneliness fills my thoughts, draw my attention back to Your steady presence. Help me receive the support You provide and give me courage to ask for what I need. When feeling unseen feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "God of compassion, hold me gently as I work through loneliness. Guard my heart from comparison and help me honor the path You are growing in me. Give me a heart that can receive belonging without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Deuteronomy 31:8",
+      "prayer": "Faithful God, I do not want loneliness to have the final word over my day. Give me patience with the process and grace for myself while I learn and grow. Let belonging shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "Lord Jesus, walk beside me while I face loneliness and show me the next faithful step. Help me lay down burdens that were never mine to carry and focus on what matters most. When feeling unseen feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Proverbs 3:5–6",
+      "prayer": "Father, give me room to name loneliness and the courage to receive Your help. Let this difficult feeling become a place where I meet Your compassion, not a reason to give up. Give me a heart that can receive belonging without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Deuteronomy 31:8",
+      "prayer": "God, when I feel surrounded by loneliness, remind me that I am not beyond Your care. Remind me of the promises in Scripture and help me hold them close throughout this day. Let belonging shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "Gracious Lord, I place loneliness before You and ask You to guide my response. Lead me toward a response that brings life, clarity, and peace to the people around me. When feeling unseen feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Matthew 11:28",
+      "prayer": "Dear God, meet me honestly in loneliness. Help me release feeling unseen one piece at a time and receive Your belonging. Give me a heart that can receive belonging without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Deuteronomy 31:8",
+      "prayer": "Heavenly Father, I bring You loneliness without pretending I am fine. Teach me to pause, breathe, and remember that Your presence is with me in this moment. Let belonging shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "Lord, You already know how deeply I am feeling loneliness; help me bring it into Your light. Give me wisdom to know what I can change, humility to accept what I cannot, and strength for the difference. When feeling unseen feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "2 Corinthians 12:9",
+      "prayer": "Father, when loneliness fills my thoughts, draw my attention back to Your steady presence. Remind me that I do not have to solve everything today; show me the next right step. Give me a heart that can receive belonging without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Deuteronomy 31:8",
+      "prayer": "God of compassion, hold me gently as I work through loneliness. Quiet the harsh words I say to myself and replace them with truth shaped by Your love. Let belonging shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "Faithful God, I do not want loneliness to have the final word over my day. Surround me with safe, caring people, and help me reach out rather than carry this alone. When feeling unseen feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 121:1–2",
+      "prayer": "Lord Jesus, walk beside me while I face loneliness and show me the next faithful step. Help me notice the small signs of Your care that I might otherwise overlook. Give me a heart that can receive belonging without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Deuteronomy 31:8",
+      "prayer": "Father, give me room to name loneliness and the courage to receive Your help. Keep my heart tender without leaving me without boundaries, discernment, or courage. Let belonging shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "God, when I feel surrounded by loneliness, remind me that I am not beyond Your care. Let Your Word steady my thoughts and help me respond with patience instead of panic. When feeling unseen feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "John 14:27",
+      "prayer": "Gracious Lord, I place loneliness before You and ask You to guide my response. Renew my strength for today and teach me to accept rest as a gift, not a failure. Give me a heart that can receive belonging without rushing the work You are doing in me. I place this day in Your hands. Amen."
     }
   ],
   "Grief": [
     {
-      "title": "A Prayer for a Grieving Heart",
-      "prayer": "Heavenly Father, my heart is hurting. Hold me close through every tear and every difficult memory. Give me strength for today and comfort when the pain feels overwhelming. Amen.",
       "scripture": "Psalm 34:18",
-      "encouragement": "God is near to the brokenhearted."
+      "prayer": "Dear God, meet me honestly in grief. Help me release the ache of loss one piece at a time and receive Your comfort. Let comfort shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Matthew 5:4",
+      "prayer": "Heavenly Father, I bring You grief without pretending I am fine. Teach me to pause, breathe, and remember that Your presence is with me in this moment. When the ache of loss feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 23:1",
+      "prayer": "Lord, You already know how deeply I am feeling grief; help me bring it into Your light. Give me wisdom to know what I can change, humility to accept what I cannot, and strength for the difference. Give me a heart that can receive comfort without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "Father, when grief fills my thoughts, draw my attention back to Your steady presence. Remind me that I do not have to solve everything today; show me the next right step. Let comfort shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Matthew 5:4",
+      "prayer": "God of compassion, hold me gently as I work through grief. Quiet the harsh words I say to myself and replace them with truth shaped by Your love. When the ache of loss feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 46:10",
+      "prayer": "Faithful God, I do not want grief to have the final word over my day. Surround me with safe, caring people, and help me reach out rather than carry this alone. Give me a heart that can receive comfort without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "Lord Jesus, walk beside me while I face grief and show me the next faithful step. Help me notice the small signs of Your care that I might otherwise overlook. Let comfort shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Matthew 5:4",
+      "prayer": "Father, give me room to name grief and the courage to receive Your help. Keep my heart tender without leaving me without boundaries, discernment, or courage. When the ache of loss feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Isaiah 26:3",
+      "prayer": "God, when I feel surrounded by grief, remind me that I am not beyond Your care. Let Your Word steady my thoughts and help me respond with patience instead of panic. Give me a heart that can receive comfort without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "Gracious Lord, I place grief before You and ask You to guide my response. Renew my strength for today and teach me to accept rest as a gift, not a failure. Let comfort shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Matthew 5:4",
+      "prayer": "Dear God, meet me honestly in grief. Help me be honest about what hurts while still making room for healing and hope. When the ache of loss feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Romans 15:13",
+      "prayer": "Heavenly Father, I bring You grief without pretending I am fine. Guide my choices so that my next action reflects wisdom, kindness, and trust. Give me a heart that can receive comfort without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "Lord, You already know how deeply I am feeling grief; help me bring it into Your light. When my thoughts begin to race, bring me back to what is true and what is in front of me. Let comfort shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Matthew 5:4",
+      "prayer": "Father, when grief fills my thoughts, draw my attention back to Your steady presence. Help me receive the support You provide and give me courage to ask for what I need. When the ache of loss feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "God of compassion, hold me gently as I work through grief. Guard my heart from comparison and help me honor the path You are growing in me. Give me a heart that can receive comfort without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "Faithful God, I do not want grief to have the final word over my day. Give me patience with the process and grace for myself while I learn and grow. Let comfort shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Matthew 5:4",
+      "prayer": "Lord Jesus, walk beside me while I face grief and show me the next faithful step. Help me lay down burdens that were never mine to carry and focus on what matters most. When the ache of loss feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Proverbs 3:5–6",
+      "prayer": "Father, give me room to name grief and the courage to receive Your help. Let this difficult feeling become a place where I meet Your compassion, not a reason to give up. Give me a heart that can receive comfort without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "God, when I feel surrounded by grief, remind me that I am not beyond Your care. Remind me of the promises in Scripture and help me hold them close throughout this day. Let comfort shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Matthew 5:4",
+      "prayer": "Gracious Lord, I place grief before You and ask You to guide my response. Lead me toward a response that brings life, clarity, and peace to the people around me. When the ache of loss feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Matthew 11:28",
+      "prayer": "Dear God, meet me honestly in grief. Help me release the ache of loss one piece at a time and receive Your comfort. Give me a heart that can receive comfort without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "Heavenly Father, I bring You grief without pretending I am fine. Teach me to pause, breathe, and remember that Your presence is with me in this moment. Let comfort shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Matthew 5:4",
+      "prayer": "Lord, You already know how deeply I am feeling grief; help me bring it into Your light. Give me wisdom to know what I can change, humility to accept what I cannot, and strength for the difference. When the ache of loss feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "2 Corinthians 12:9",
+      "prayer": "Father, when grief fills my thoughts, draw my attention back to Your steady presence. Remind me that I do not have to solve everything today; show me the next right step. Give me a heart that can receive comfort without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "God of compassion, hold me gently as I work through grief. Quiet the harsh words I say to myself and replace them with truth shaped by Your love. Let comfort shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Matthew 5:4",
+      "prayer": "Faithful God, I do not want grief to have the final word over my day. Surround me with safe, caring people, and help me reach out rather than carry this alone. When the ache of loss feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 121:1–2",
+      "prayer": "Lord Jesus, walk beside me while I face grief and show me the next faithful step. Help me notice the small signs of Your care that I might otherwise overlook. Give me a heart that can receive comfort without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "Father, give me room to name grief and the courage to receive Your help. Keep my heart tender without leaving me without boundaries, discernment, or courage. Let comfort shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Matthew 5:4",
+      "prayer": "God, when I feel surrounded by grief, remind me that I am not beyond Your care. Let Your Word steady my thoughts and help me respond with patience instead of panic. When the ache of loss feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "John 14:27",
+      "prayer": "Gracious Lord, I place grief before You and ask You to guide my response. Renew my strength for today and teach me to accept rest as a gift, not a failure. Give me a heart that can receive comfort without rushing the work You are doing in me. I place this day in Your hands. Amen."
     }
   ],
   "Anger": [
     {
-      "title": "A Prayer for a Calm Spirit",
-      "prayer": "Lord, help me pause before I speak or act. Soften my heart, guide my words, and show me how to respond with wisdom instead of anger. Give me peace. Amen.",
-      "scripture": "James 1:19-20",
-      "encouragement": "You can choose a peaceful response, one moment at a time."
+      "scripture": "James 1:19–20",
+      "prayer": "Dear God, meet me honestly in anger. Help me release what has upset me one piece at a time and receive Your patience. Let patience shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Proverbs 15:1",
+      "prayer": "Heavenly Father, I bring You anger without pretending I am fine. Teach me to pause, breathe, and remember that Your presence is with me in this moment. When what has upset me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 23:1",
+      "prayer": "Lord, You already know how deeply I am feeling anger; help me bring it into Your light. Give me wisdom to know what I can change, humility to accept what I cannot, and strength for the difference. Give me a heart that can receive patience without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "James 1:19–20",
+      "prayer": "Father, when anger fills my thoughts, draw my attention back to Your steady presence. Remind me that I do not have to solve everything today; show me the next right step. Let patience shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Proverbs 15:1",
+      "prayer": "God of compassion, hold me gently as I work through anger. Quiet the harsh words I say to myself and replace them with truth shaped by Your love. When what has upset me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 46:10",
+      "prayer": "Faithful God, I do not want anger to have the final word over my day. Surround me with safe, caring people, and help me reach out rather than carry this alone. Give me a heart that can receive patience without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "James 1:19–20",
+      "prayer": "Lord Jesus, walk beside me while I face anger and show me the next faithful step. Help me notice the small signs of Your care that I might otherwise overlook. Let patience shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Proverbs 15:1",
+      "prayer": "Father, give me room to name anger and the courage to receive Your help. Keep my heart tender without leaving me without boundaries, discernment, or courage. When what has upset me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Isaiah 26:3",
+      "prayer": "God, when I feel surrounded by anger, remind me that I am not beyond Your care. Let Your Word steady my thoughts and help me respond with patience instead of panic. Give me a heart that can receive patience without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "James 1:19–20",
+      "prayer": "Gracious Lord, I place anger before You and ask You to guide my response. Renew my strength for today and teach me to accept rest as a gift, not a failure. Let patience shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Proverbs 15:1",
+      "prayer": "Dear God, meet me honestly in anger. Help me be honest about what hurts while still making room for healing and hope. When what has upset me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Romans 15:13",
+      "prayer": "Heavenly Father, I bring You anger without pretending I am fine. Guide my choices so that my next action reflects wisdom, kindness, and trust. Give me a heart that can receive patience without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "James 1:19–20",
+      "prayer": "Lord, You already know how deeply I am feeling anger; help me bring it into Your light. When my thoughts begin to race, bring me back to what is true and what is in front of me. Let patience shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Proverbs 15:1",
+      "prayer": "Father, when anger fills my thoughts, draw my attention back to Your steady presence. Help me receive the support You provide and give me courage to ask for what I need. When what has upset me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "God of compassion, hold me gently as I work through anger. Guard my heart from comparison and help me honor the path You are growing in me. Give me a heart that can receive patience without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "James 1:19–20",
+      "prayer": "Faithful God, I do not want anger to have the final word over my day. Give me patience with the process and grace for myself while I learn and grow. Let patience shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Proverbs 15:1",
+      "prayer": "Lord Jesus, walk beside me while I face anger and show me the next faithful step. Help me lay down burdens that were never mine to carry and focus on what matters most. When what has upset me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Proverbs 3:5–6",
+      "prayer": "Father, give me room to name anger and the courage to receive Your help. Let this difficult feeling become a place where I meet Your compassion, not a reason to give up. Give me a heart that can receive patience without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "James 1:19–20",
+      "prayer": "God, when I feel surrounded by anger, remind me that I am not beyond Your care. Remind me of the promises in Scripture and help me hold them close throughout this day. Let patience shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Proverbs 15:1",
+      "prayer": "Gracious Lord, I place anger before You and ask You to guide my response. Lead me toward a response that brings life, clarity, and peace to the people around me. When what has upset me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Matthew 11:28",
+      "prayer": "Dear God, meet me honestly in anger. Help me release what has upset me one piece at a time and receive Your patience. Give me a heart that can receive patience without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "James 1:19–20",
+      "prayer": "Heavenly Father, I bring You anger without pretending I am fine. Teach me to pause, breathe, and remember that Your presence is with me in this moment. Let patience shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Proverbs 15:1",
+      "prayer": "Lord, You already know how deeply I am feeling anger; help me bring it into Your light. Give me wisdom to know what I can change, humility to accept what I cannot, and strength for the difference. When what has upset me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "2 Corinthians 12:9",
+      "prayer": "Father, when anger fills my thoughts, draw my attention back to Your steady presence. Remind me that I do not have to solve everything today; show me the next right step. Give me a heart that can receive patience without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "James 1:19–20",
+      "prayer": "God of compassion, hold me gently as I work through anger. Quiet the harsh words I say to myself and replace them with truth shaped by Your love. Let patience shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Proverbs 15:1",
+      "prayer": "Faithful God, I do not want anger to have the final word over my day. Surround me with safe, caring people, and help me reach out rather than carry this alone. When what has upset me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 121:1–2",
+      "prayer": "Lord Jesus, walk beside me while I face anger and show me the next faithful step. Help me notice the small signs of Your care that I might otherwise overlook. Give me a heart that can receive patience without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "James 1:19–20",
+      "prayer": "Father, give me room to name anger and the courage to receive Your help. Keep my heart tender without leaving me without boundaries, discernment, or courage. Let patience shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Proverbs 15:1",
+      "prayer": "God, when I feel surrounded by anger, remind me that I am not beyond Your care. Let Your Word steady my thoughts and help me respond with patience instead of panic. When what has upset me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "John 14:27",
+      "prayer": "Gracious Lord, I place anger before You and ask You to guide my response. Renew my strength for today and teach me to accept rest as a gift, not a failure. Give me a heart that can receive patience without rushing the work You are doing in me. I place this day in Your hands. Amen."
     }
   ],
   "Joy": [
     {
-      "title": "A Prayer of Gratitude and Joy",
-      "prayer": "Father, thank You for the blessings I sometimes overlook. Let my joy come from knowing You. Help me celebrate the good, appreciate today, and share kindness with others. Amen.",
       "scripture": "Nehemiah 8:10",
-      "encouragement": "Let gratitude remind you of the goodness around you."
+      "prayer": "Dear God, meet me honestly in joy. Help me release the good gifts in this day one piece at a time and receive Your gratitude. Let gratitude shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 118:24",
+      "prayer": "Heavenly Father, I bring You joy without pretending I am fine. Teach me to pause, breathe, and remember that Your presence is with me in this moment. When the good gifts in this day feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 23:1",
+      "prayer": "Lord, You already know how deeply I am feeling joy; help me bring it into Your light. Give me wisdom to know what I can change, humility to accept what I cannot, and strength for the difference. Give me a heart that can receive gratitude without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Nehemiah 8:10",
+      "prayer": "Father, when joy fills my thoughts, draw my attention back to Your steady presence. Remind me that I do not have to solve everything today; show me the next right step. Let gratitude shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 118:24",
+      "prayer": "God of compassion, hold me gently as I work through joy. Quiet the harsh words I say to myself and replace them with truth shaped by Your love. When the good gifts in this day feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 46:10",
+      "prayer": "Faithful God, I do not want joy to have the final word over my day. Surround me with safe, caring people, and help me reach out rather than carry this alone. Give me a heart that can receive gratitude without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Nehemiah 8:10",
+      "prayer": "Lord Jesus, walk beside me while I face joy and show me the next faithful step. Help me notice the small signs of Your care that I might otherwise overlook. Let gratitude shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 118:24",
+      "prayer": "Father, give me room to name joy and the courage to receive Your help. Keep my heart tender without leaving me without boundaries, discernment, or courage. When the good gifts in this day feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Isaiah 26:3",
+      "prayer": "God, when I feel surrounded by joy, remind me that I am not beyond Your care. Let Your Word steady my thoughts and help me respond with patience instead of panic. Give me a heart that can receive gratitude without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Nehemiah 8:10",
+      "prayer": "Gracious Lord, I place joy before You and ask You to guide my response. Renew my strength for today and teach me to accept rest as a gift, not a failure. Let gratitude shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 118:24",
+      "prayer": "Dear God, meet me honestly in joy. Help me be honest about what hurts while still making room for healing and hope. When the good gifts in this day feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Romans 15:13",
+      "prayer": "Heavenly Father, I bring You joy without pretending I am fine. Guide my choices so that my next action reflects wisdom, kindness, and trust. Give me a heart that can receive gratitude without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Nehemiah 8:10",
+      "prayer": "Lord, You already know how deeply I am feeling joy; help me bring it into Your light. When my thoughts begin to race, bring me back to what is true and what is in front of me. Let gratitude shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 118:24",
+      "prayer": "Father, when joy fills my thoughts, draw my attention back to Your steady presence. Help me receive the support You provide and give me courage to ask for what I need. When the good gifts in this day feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "God of compassion, hold me gently as I work through joy. Guard my heart from comparison and help me honor the path You are growing in me. Give me a heart that can receive gratitude without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Nehemiah 8:10",
+      "prayer": "Faithful God, I do not want joy to have the final word over my day. Give me patience with the process and grace for myself while I learn and grow. Let gratitude shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 118:24",
+      "prayer": "Lord Jesus, walk beside me while I face joy and show me the next faithful step. Help me lay down burdens that were never mine to carry and focus on what matters most. When the good gifts in this day feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Proverbs 3:5–6",
+      "prayer": "Father, give me room to name joy and the courage to receive Your help. Let this difficult feeling become a place where I meet Your compassion, not a reason to give up. Give me a heart that can receive gratitude without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Nehemiah 8:10",
+      "prayer": "God, when I feel surrounded by joy, remind me that I am not beyond Your care. Remind me of the promises in Scripture and help me hold them close throughout this day. Let gratitude shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 118:24",
+      "prayer": "Gracious Lord, I place joy before You and ask You to guide my response. Lead me toward a response that brings life, clarity, and peace to the people around me. When the good gifts in this day feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Matthew 11:28",
+      "prayer": "Dear God, meet me honestly in joy. Help me release the good gifts in this day one piece at a time and receive Your gratitude. Give me a heart that can receive gratitude without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Nehemiah 8:10",
+      "prayer": "Heavenly Father, I bring You joy without pretending I am fine. Teach me to pause, breathe, and remember that Your presence is with me in this moment. Let gratitude shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 118:24",
+      "prayer": "Lord, You already know how deeply I am feeling joy; help me bring it into Your light. Give me wisdom to know what I can change, humility to accept what I cannot, and strength for the difference. When the good gifts in this day feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "2 Corinthians 12:9",
+      "prayer": "Father, when joy fills my thoughts, draw my attention back to Your steady presence. Remind me that I do not have to solve everything today; show me the next right step. Give me a heart that can receive gratitude without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Nehemiah 8:10",
+      "prayer": "God of compassion, hold me gently as I work through joy. Quiet the harsh words I say to myself and replace them with truth shaped by Your love. Let gratitude shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 118:24",
+      "prayer": "Faithful God, I do not want joy to have the final word over my day. Surround me with safe, caring people, and help me reach out rather than carry this alone. When the good gifts in this day feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 121:1–2",
+      "prayer": "Lord Jesus, walk beside me while I face joy and show me the next faithful step. Help me notice the small signs of Your care that I might otherwise overlook. Give me a heart that can receive gratitude without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Nehemiah 8:10",
+      "prayer": "Father, give me room to name joy and the courage to receive Your help. Keep my heart tender without leaving me without boundaries, discernment, or courage. Let gratitude shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Psalm 118:24",
+      "prayer": "God, when I feel surrounded by joy, remind me that I am not beyond Your care. Let Your Word steady my thoughts and help me respond with patience instead of panic. When the good gifts in this day feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "John 14:27",
+      "prayer": "Gracious Lord, I place joy before You and ask You to guide my response. Renew my strength for today and teach me to accept rest as a gift, not a failure. Give me a heart that can receive gratitude without rushing the work You are doing in me. I place this day in Your hands. Amen."
     }
   ],
   "Confusion": [
     {
-      "title": "A Prayer for Direction",
-      "prayer": "God, I do not have all the answers right now. Clear my thoughts and guide my decisions. Help me recognize the next right step and trust You while the bigger picture is still unclear. Amen.",
-      "scripture": "Proverbs 3:5-6",
-      "encouragement": "You do not need every answer to take your next step with God."
+      "scripture": "James 1:5",
+      "prayer": "Dear God, meet me honestly in confusion. Help me release the decisions before me one piece at a time and receive Your wisdom. Let wisdom shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Proverbs 3:5–6",
+      "prayer": "Heavenly Father, I bring You confusion without pretending I am fine. Teach me to pause, breathe, and remember that Your presence is with me in this moment. When the decisions before me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 23:1",
+      "prayer": "Lord, You already know how deeply I am feeling confusion; help me bring it into Your light. Give me wisdom to know what I can change, humility to accept what I cannot, and strength for the difference. Give me a heart that can receive wisdom without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "James 1:5",
+      "prayer": "Father, when confusion fills my thoughts, draw my attention back to Your steady presence. Remind me that I do not have to solve everything today; show me the next right step. Let wisdom shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Proverbs 3:5–6",
+      "prayer": "God of compassion, hold me gently as I work through confusion. Quiet the harsh words I say to myself and replace them with truth shaped by Your love. When the decisions before me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 46:10",
+      "prayer": "Faithful God, I do not want confusion to have the final word over my day. Surround me with safe, caring people, and help me reach out rather than carry this alone. Give me a heart that can receive wisdom without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "James 1:5",
+      "prayer": "Lord Jesus, walk beside me while I face confusion and show me the next faithful step. Help me notice the small signs of Your care that I might otherwise overlook. Let wisdom shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Proverbs 3:5–6",
+      "prayer": "Father, give me room to name confusion and the courage to receive Your help. Keep my heart tender without leaving me without boundaries, discernment, or courage. When the decisions before me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Isaiah 26:3",
+      "prayer": "God, when I feel surrounded by confusion, remind me that I am not beyond Your care. Let Your Word steady my thoughts and help me respond with patience instead of panic. Give me a heart that can receive wisdom without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "James 1:5",
+      "prayer": "Gracious Lord, I place confusion before You and ask You to guide my response. Renew my strength for today and teach me to accept rest as a gift, not a failure. Let wisdom shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Proverbs 3:5–6",
+      "prayer": "Dear God, meet me honestly in confusion. Help me be honest about what hurts while still making room for healing and hope. When the decisions before me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Romans 15:13",
+      "prayer": "Heavenly Father, I bring You confusion without pretending I am fine. Guide my choices so that my next action reflects wisdom, kindness, and trust. Give me a heart that can receive wisdom without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "James 1:5",
+      "prayer": "Lord, You already know how deeply I am feeling confusion; help me bring it into Your light. When my thoughts begin to race, bring me back to what is true and what is in front of me. Let wisdom shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Proverbs 3:5–6",
+      "prayer": "Father, when confusion fills my thoughts, draw my attention back to Your steady presence. Help me receive the support You provide and give me courage to ask for what I need. When the decisions before me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "God of compassion, hold me gently as I work through confusion. Guard my heart from comparison and help me honor the path You are growing in me. Give me a heart that can receive wisdom without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "James 1:5",
+      "prayer": "Faithful God, I do not want confusion to have the final word over my day. Give me patience with the process and grace for myself while I learn and grow. Let wisdom shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Proverbs 3:5–6",
+      "prayer": "Lord Jesus, walk beside me while I face confusion and show me the next faithful step. Help me lay down burdens that were never mine to carry and focus on what matters most. When the decisions before me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Proverbs 3:5–6",
+      "prayer": "Father, give me room to name confusion and the courage to receive Your help. Let this difficult feeling become a place where I meet Your compassion, not a reason to give up. Give me a heart that can receive wisdom without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "James 1:5",
+      "prayer": "God, when I feel surrounded by confusion, remind me that I am not beyond Your care. Remind me of the promises in Scripture and help me hold them close throughout this day. Let wisdom shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Proverbs 3:5–6",
+      "prayer": "Gracious Lord, I place confusion before You and ask You to guide my response. Lead me toward a response that brings life, clarity, and peace to the people around me. When the decisions before me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Matthew 11:28",
+      "prayer": "Dear God, meet me honestly in confusion. Help me release the decisions before me one piece at a time and receive Your wisdom. Give me a heart that can receive wisdom without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "James 1:5",
+      "prayer": "Heavenly Father, I bring You confusion without pretending I am fine. Teach me to pause, breathe, and remember that Your presence is with me in this moment. Let wisdom shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Proverbs 3:5–6",
+      "prayer": "Lord, You already know how deeply I am feeling confusion; help me bring it into Your light. Give me wisdom to know what I can change, humility to accept what I cannot, and strength for the difference. When the decisions before me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "2 Corinthians 12:9",
+      "prayer": "Father, when confusion fills my thoughts, draw my attention back to Your steady presence. Remind me that I do not have to solve everything today; show me the next right step. Give me a heart that can receive wisdom without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "James 1:5",
+      "prayer": "God of compassion, hold me gently as I work through confusion. Quiet the harsh words I say to myself and replace them with truth shaped by Your love. Let wisdom shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Proverbs 3:5–6",
+      "prayer": "Faithful God, I do not want confusion to have the final word over my day. Surround me with safe, caring people, and help me reach out rather than carry this alone. When the decisions before me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 121:1–2",
+      "prayer": "Lord Jesus, walk beside me while I face confusion and show me the next faithful step. Help me notice the small signs of Your care that I might otherwise overlook. Give me a heart that can receive wisdom without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "James 1:5",
+      "prayer": "Father, give me room to name confusion and the courage to receive Your help. Keep my heart tender without leaving me without boundaries, discernment, or courage. Let wisdom shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Proverbs 3:5–6",
+      "prayer": "God, when I feel surrounded by confusion, remind me that I am not beyond Your care. Let Your Word steady my thoughts and help me respond with patience instead of panic. When the decisions before me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "John 14:27",
+      "prayer": "Gracious Lord, I place confusion before You and ask You to guide my response. Renew my strength for today and teach me to accept rest as a gift, not a failure. Give me a heart that can receive wisdom without rushing the work You are doing in me. I place this day in Your hands. Amen."
     }
   ],
   "Hope": [
     {
-      "title": "A Prayer for Renewed Hope",
-      "prayer": "Father, breathe fresh hope into my heart. When circumstances feel difficult, remind me that my story is still unfolding. Help me keep believing in Your goodness and trusting Your promises. Amen.",
       "scripture": "Romans 15:13",
-      "encouragement": "There is still room for hope and new beginnings."
+      "prayer": "Dear God, meet me honestly in hope. Help me release the future I cannot yet see one piece at a time and receive Your expectation. Let expectation shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Lamentations 3:22–23",
+      "prayer": "Heavenly Father, I bring You hope without pretending I am fine. Teach me to pause, breathe, and remember that Your presence is with me in this moment. When the future I cannot yet see feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 23:1",
+      "prayer": "Lord, You already know how deeply I am feeling hope; help me bring it into Your light. Give me wisdom to know what I can change, humility to accept what I cannot, and strength for the difference. Give me a heart that can receive expectation without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Romans 15:13",
+      "prayer": "Father, when hope fills my thoughts, draw my attention back to Your steady presence. Remind me that I do not have to solve everything today; show me the next right step. Let expectation shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Lamentations 3:22–23",
+      "prayer": "God of compassion, hold me gently as I work through hope. Quiet the harsh words I say to myself and replace them with truth shaped by Your love. When the future I cannot yet see feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 46:10",
+      "prayer": "Faithful God, I do not want hope to have the final word over my day. Surround me with safe, caring people, and help me reach out rather than carry this alone. Give me a heart that can receive expectation without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Romans 15:13",
+      "prayer": "Lord Jesus, walk beside me while I face hope and show me the next faithful step. Help me notice the small signs of Your care that I might otherwise overlook. Let expectation shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Lamentations 3:22–23",
+      "prayer": "Father, give me room to name hope and the courage to receive Your help. Keep my heart tender without leaving me without boundaries, discernment, or courage. When the future I cannot yet see feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Isaiah 26:3",
+      "prayer": "God, when I feel surrounded by hope, remind me that I am not beyond Your care. Let Your Word steady my thoughts and help me respond with patience instead of panic. Give me a heart that can receive expectation without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Romans 15:13",
+      "prayer": "Gracious Lord, I place hope before You and ask You to guide my response. Renew my strength for today and teach me to accept rest as a gift, not a failure. Let expectation shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Lamentations 3:22–23",
+      "prayer": "Dear God, meet me honestly in hope. Help me be honest about what hurts while still making room for healing and hope. When the future I cannot yet see feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Romans 15:13",
+      "prayer": "Heavenly Father, I bring You hope without pretending I am fine. Guide my choices so that my next action reflects wisdom, kindness, and trust. Give me a heart that can receive expectation without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Romans 15:13",
+      "prayer": "Lord, You already know how deeply I am feeling hope; help me bring it into Your light. When my thoughts begin to race, bring me back to what is true and what is in front of me. Let expectation shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Lamentations 3:22–23",
+      "prayer": "Father, when hope fills my thoughts, draw my attention back to Your steady presence. Help me receive the support You provide and give me courage to ask for what I need. When the future I cannot yet see feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "God of compassion, hold me gently as I work through hope. Guard my heart from comparison and help me honor the path You are growing in me. Give me a heart that can receive expectation without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Romans 15:13",
+      "prayer": "Faithful God, I do not want hope to have the final word over my day. Give me patience with the process and grace for myself while I learn and grow. Let expectation shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Lamentations 3:22–23",
+      "prayer": "Lord Jesus, walk beside me while I face hope and show me the next faithful step. Help me lay down burdens that were never mine to carry and focus on what matters most. When the future I cannot yet see feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Proverbs 3:5–6",
+      "prayer": "Father, give me room to name hope and the courage to receive Your help. Let this difficult feeling become a place where I meet Your compassion, not a reason to give up. Give me a heart that can receive expectation without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Romans 15:13",
+      "prayer": "God, when I feel surrounded by hope, remind me that I am not beyond Your care. Remind me of the promises in Scripture and help me hold them close throughout this day. Let expectation shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Lamentations 3:22–23",
+      "prayer": "Gracious Lord, I place hope before You and ask You to guide my response. Lead me toward a response that brings life, clarity, and peace to the people around me. When the future I cannot yet see feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Matthew 11:28",
+      "prayer": "Dear God, meet me honestly in hope. Help me release the future I cannot yet see one piece at a time and receive Your expectation. Give me a heart that can receive expectation without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Romans 15:13",
+      "prayer": "Heavenly Father, I bring You hope without pretending I am fine. Teach me to pause, breathe, and remember that Your presence is with me in this moment. Let expectation shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Lamentations 3:22–23",
+      "prayer": "Lord, You already know how deeply I am feeling hope; help me bring it into Your light. Give me wisdom to know what I can change, humility to accept what I cannot, and strength for the difference. When the future I cannot yet see feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "2 Corinthians 12:9",
+      "prayer": "Father, when hope fills my thoughts, draw my attention back to Your steady presence. Remind me that I do not have to solve everything today; show me the next right step. Give me a heart that can receive expectation without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Romans 15:13",
+      "prayer": "God of compassion, hold me gently as I work through hope. Quiet the harsh words I say to myself and replace them with truth shaped by Your love. Let expectation shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Lamentations 3:22–23",
+      "prayer": "Faithful God, I do not want hope to have the final word over my day. Surround me with safe, caring people, and help me reach out rather than carry this alone. When the future I cannot yet see feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 121:1–2",
+      "prayer": "Lord Jesus, walk beside me while I face hope and show me the next faithful step. Help me notice the small signs of Your care that I might otherwise overlook. Give me a heart that can receive expectation without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Romans 15:13",
+      "prayer": "Father, give me room to name hope and the courage to receive Your help. Keep my heart tender without leaving me without boundaries, discernment, or courage. Let expectation shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Lamentations 3:22–23",
+      "prayer": "God, when I feel surrounded by hope, remind me that I am not beyond Your care. Let Your Word steady my thoughts and help me respond with patience instead of panic. When the future I cannot yet see feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "John 14:27",
+      "prayer": "Gracious Lord, I place hope before You and ask You to guide my response. Renew my strength for today and teach me to accept rest as a gift, not a failure. Give me a heart that can receive expectation without rushing the work You are doing in me. I place this day in Your hands. Amen."
     }
   ],
   "Peace": [
     {
-      "title": "A Prayer for Peace",
-      "prayer": "Lord, settle my spirit and quiet the noise around me. Help me rest in Your presence instead of being ruled by my circumstances. Let Your peace guard my heart and mind. Amen.",
       "scripture": "John 14:27",
-      "encouragement": "You can find stillness in God's presence."
+      "prayer": "Dear God, meet me honestly in restlessness. Help me release the noise around and within me one piece at a time and receive Your stillness. Let stillness shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Isaiah 26:3",
+      "prayer": "Heavenly Father, I bring You restlessness without pretending I am fine. Teach me to pause, breathe, and remember that Your presence is with me in this moment. When the noise around and within me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 23:1",
+      "prayer": "Lord, You already know how deeply I am feeling restlessness; help me bring it into Your light. Give me wisdom to know what I can change, humility to accept what I cannot, and strength for the difference. Give me a heart that can receive stillness without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "John 14:27",
+      "prayer": "Father, when restlessness fills my thoughts, draw my attention back to Your steady presence. Remind me that I do not have to solve everything today; show me the next right step. Let stillness shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Isaiah 26:3",
+      "prayer": "God of compassion, hold me gently as I work through restlessness. Quiet the harsh words I say to myself and replace them with truth shaped by Your love. When the noise around and within me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 46:10",
+      "prayer": "Faithful God, I do not want restlessness to have the final word over my day. Surround me with safe, caring people, and help me reach out rather than carry this alone. Give me a heart that can receive stillness without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "John 14:27",
+      "prayer": "Lord Jesus, walk beside me while I face restlessness and show me the next faithful step. Help me notice the small signs of Your care that I might otherwise overlook. Let stillness shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Isaiah 26:3",
+      "prayer": "Father, give me room to name restlessness and the courage to receive Your help. Keep my heart tender without leaving me without boundaries, discernment, or courage. When the noise around and within me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Isaiah 26:3",
+      "prayer": "God, when I feel surrounded by restlessness, remind me that I am not beyond Your care. Let Your Word steady my thoughts and help me respond with patience instead of panic. Give me a heart that can receive stillness without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "John 14:27",
+      "prayer": "Gracious Lord, I place restlessness before You and ask You to guide my response. Renew my strength for today and teach me to accept rest as a gift, not a failure. Let stillness shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Isaiah 26:3",
+      "prayer": "Dear God, meet me honestly in restlessness. Help me be honest about what hurts while still making room for healing and hope. When the noise around and within me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Romans 15:13",
+      "prayer": "Heavenly Father, I bring You restlessness without pretending I am fine. Guide my choices so that my next action reflects wisdom, kindness, and trust. Give me a heart that can receive stillness without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "John 14:27",
+      "prayer": "Lord, You already know how deeply I am feeling restlessness; help me bring it into Your light. When my thoughts begin to race, bring me back to what is true and what is in front of me. Let stillness shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Isaiah 26:3",
+      "prayer": "Father, when restlessness fills my thoughts, draw my attention back to Your steady presence. Help me receive the support You provide and give me courage to ask for what I need. When the noise around and within me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "God of compassion, hold me gently as I work through restlessness. Guard my heart from comparison and help me honor the path You are growing in me. Give me a heart that can receive stillness without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "John 14:27",
+      "prayer": "Faithful God, I do not want restlessness to have the final word over my day. Give me patience with the process and grace for myself while I learn and grow. Let stillness shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Isaiah 26:3",
+      "prayer": "Lord Jesus, walk beside me while I face restlessness and show me the next faithful step. Help me lay down burdens that were never mine to carry and focus on what matters most. When the noise around and within me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Proverbs 3:5–6",
+      "prayer": "Father, give me room to name restlessness and the courage to receive Your help. Let this difficult feeling become a place where I meet Your compassion, not a reason to give up. Give me a heart that can receive stillness without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "John 14:27",
+      "prayer": "God, when I feel surrounded by restlessness, remind me that I am not beyond Your care. Remind me of the promises in Scripture and help me hold them close throughout this day. Let stillness shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Isaiah 26:3",
+      "prayer": "Gracious Lord, I place restlessness before You and ask You to guide my response. Lead me toward a response that brings life, clarity, and peace to the people around me. When the noise around and within me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Matthew 11:28",
+      "prayer": "Dear God, meet me honestly in restlessness. Help me release the noise around and within me one piece at a time and receive Your stillness. Give me a heart that can receive stillness without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "John 14:27",
+      "prayer": "Heavenly Father, I bring You restlessness without pretending I am fine. Teach me to pause, breathe, and remember that Your presence is with me in this moment. Let stillness shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Isaiah 26:3",
+      "prayer": "Lord, You already know how deeply I am feeling restlessness; help me bring it into Your light. Give me wisdom to know what I can change, humility to accept what I cannot, and strength for the difference. When the noise around and within me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "2 Corinthians 12:9",
+      "prayer": "Father, when restlessness fills my thoughts, draw my attention back to Your steady presence. Remind me that I do not have to solve everything today; show me the next right step. Give me a heart that can receive stillness without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "John 14:27",
+      "prayer": "God of compassion, hold me gently as I work through restlessness. Quiet the harsh words I say to myself and replace them with truth shaped by Your love. Let stillness shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Isaiah 26:3",
+      "prayer": "Faithful God, I do not want restlessness to have the final word over my day. Surround me with safe, caring people, and help me reach out rather than carry this alone. When the noise around and within me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 121:1–2",
+      "prayer": "Lord Jesus, walk beside me while I face restlessness and show me the next faithful step. Help me notice the small signs of Your care that I might otherwise overlook. Give me a heart that can receive stillness without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "John 14:27",
+      "prayer": "Father, give me room to name restlessness and the courage to receive Your help. Keep my heart tender without leaving me without boundaries, discernment, or courage. Let stillness shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Isaiah 26:3",
+      "prayer": "God, when I feel surrounded by restlessness, remind me that I am not beyond Your care. Let Your Word steady my thoughts and help me respond with patience instead of panic. When the noise around and within me feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "John 14:27",
+      "prayer": "Gracious Lord, I place restlessness before You and ask You to guide my response. Renew my strength for today and teach me to accept rest as a gift, not a failure. Give me a heart that can receive stillness without rushing the work You are doing in me. I place this day in Your hands. Amen."
     }
   ],
   "Faith": [
     {
-      "title": "A Prayer to Strengthen My Faith",
-      "prayer": "Heavenly Father, strengthen my faith when I cannot see what You are doing. Help me trust Your timing, believe Your promises, and keep walking with You even when the road is uncertain. Amen.",
       "scripture": "Hebrews 11:1",
-      "encouragement": "Faith keeps reaching for God even when the way is unclear."
+      "prayer": "Dear God, meet me honestly in uncertainty in my faith. Help me release the parts of the journey I cannot see one piece at a time and receive Your trust. Let trust shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Mark 9:24",
+      "prayer": "Heavenly Father, I bring You uncertainty in my faith without pretending I am fine. Teach me to pause, breathe, and remember that Your presence is with me in this moment. When the parts of the journey I cannot see feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 23:1",
+      "prayer": "Lord, You already know how deeply I am feeling uncertainty in my faith; help me bring it into Your light. Give me wisdom to know what I can change, humility to accept what I cannot, and strength for the difference. Give me a heart that can receive trust without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Hebrews 11:1",
+      "prayer": "Father, when uncertainty in my faith fills my thoughts, draw my attention back to Your steady presence. Remind me that I do not have to solve everything today; show me the next right step. Let trust shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Mark 9:24",
+      "prayer": "God of compassion, hold me gently as I work through uncertainty in my faith. Quiet the harsh words I say to myself and replace them with truth shaped by Your love. When the parts of the journey I cannot see feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 46:10",
+      "prayer": "Faithful God, I do not want uncertainty in my faith to have the final word over my day. Surround me with safe, caring people, and help me reach out rather than carry this alone. Give me a heart that can receive trust without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Hebrews 11:1",
+      "prayer": "Lord Jesus, walk beside me while I face uncertainty in my faith and show me the next faithful step. Help me notice the small signs of Your care that I might otherwise overlook. Let trust shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Mark 9:24",
+      "prayer": "Father, give me room to name uncertainty in my faith and the courage to receive Your help. Keep my heart tender without leaving me without boundaries, discernment, or courage. When the parts of the journey I cannot see feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Isaiah 26:3",
+      "prayer": "God, when I feel surrounded by uncertainty in my faith, remind me that I am not beyond Your care. Let Your Word steady my thoughts and help me respond with patience instead of panic. Give me a heart that can receive trust without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Hebrews 11:1",
+      "prayer": "Gracious Lord, I place uncertainty in my faith before You and ask You to guide my response. Renew my strength for today and teach me to accept rest as a gift, not a failure. Let trust shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Mark 9:24",
+      "prayer": "Dear God, meet me honestly in uncertainty in my faith. Help me be honest about what hurts while still making room for healing and hope. When the parts of the journey I cannot see feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Romans 15:13",
+      "prayer": "Heavenly Father, I bring You uncertainty in my faith without pretending I am fine. Guide my choices so that my next action reflects wisdom, kindness, and trust. Give me a heart that can receive trust without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Hebrews 11:1",
+      "prayer": "Lord, You already know how deeply I am feeling uncertainty in my faith; help me bring it into Your light. When my thoughts begin to race, bring me back to what is true and what is in front of me. Let trust shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Mark 9:24",
+      "prayer": "Father, when uncertainty in my faith fills my thoughts, draw my attention back to Your steady presence. Help me receive the support You provide and give me courage to ask for what I need. When the parts of the journey I cannot see feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 34:18",
+      "prayer": "God of compassion, hold me gently as I work through uncertainty in my faith. Guard my heart from comparison and help me honor the path You are growing in me. Give me a heart that can receive trust without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Hebrews 11:1",
+      "prayer": "Faithful God, I do not want uncertainty in my faith to have the final word over my day. Give me patience with the process and grace for myself while I learn and grow. Let trust shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Mark 9:24",
+      "prayer": "Lord Jesus, walk beside me while I face uncertainty in my faith and show me the next faithful step. Help me lay down burdens that were never mine to carry and focus on what matters most. When the parts of the journey I cannot see feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Proverbs 3:5–6",
+      "prayer": "Father, give me room to name uncertainty in my faith and the courage to receive Your help. Let this difficult feeling become a place where I meet Your compassion, not a reason to give up. Give me a heart that can receive trust without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Hebrews 11:1",
+      "prayer": "God, when I feel surrounded by uncertainty in my faith, remind me that I am not beyond Your care. Remind me of the promises in Scripture and help me hold them close throughout this day. Let trust shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Mark 9:24",
+      "prayer": "Gracious Lord, I place uncertainty in my faith before You and ask You to guide my response. Lead me toward a response that brings life, clarity, and peace to the people around me. When the parts of the journey I cannot see feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Matthew 11:28",
+      "prayer": "Dear God, meet me honestly in uncertainty in my faith. Help me release the parts of the journey I cannot see one piece at a time and receive Your trust. Give me a heart that can receive trust without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Hebrews 11:1",
+      "prayer": "Heavenly Father, I bring You uncertainty in my faith without pretending I am fine. Teach me to pause, breathe, and remember that Your presence is with me in this moment. Let trust shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Mark 9:24",
+      "prayer": "Lord, You already know how deeply I am feeling uncertainty in my faith; help me bring it into Your light. Give me wisdom to know what I can change, humility to accept what I cannot, and strength for the difference. When the parts of the journey I cannot see feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "2 Corinthians 12:9",
+      "prayer": "Father, when uncertainty in my faith fills my thoughts, draw my attention back to Your steady presence. Remind me that I do not have to solve everything today; show me the next right step. Give me a heart that can receive trust without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Hebrews 11:1",
+      "prayer": "God of compassion, hold me gently as I work through uncertainty in my faith. Quiet the harsh words I say to myself and replace them with truth shaped by Your love. Let trust shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Mark 9:24",
+      "prayer": "Faithful God, I do not want uncertainty in my faith to have the final word over my day. Surround me with safe, caring people, and help me reach out rather than carry this alone. When the parts of the journey I cannot see feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "Psalm 121:1–2",
+      "prayer": "Lord Jesus, walk beside me while I face uncertainty in my faith and show me the next faithful step. Help me notice the small signs of Your care that I might otherwise overlook. Give me a heart that can receive trust without rushing the work You are doing in me. I place this day in Your hands. Amen."
+    },
+    {
+      "scripture": "Hebrews 11:1",
+      "prayer": "Father, give me room to name uncertainty in my faith and the courage to receive Your help. Keep my heart tender without leaving me without boundaries, discernment, or courage. Let trust shape the way I see myself, this situation, and the people around me. In Your name, Amen."
+    },
+    {
+      "scripture": "Mark 9:24",
+      "prayer": "God, when I feel surrounded by uncertainty in my faith, remind me that I am not beyond Your care. Let Your Word steady my thoughts and help me respond with patience instead of panic. When the parts of the journey I cannot see feels loud, help me hear the quiet assurance of Your love. Stay close to me and lead me forward. In Jesus’ name, Amen."
+    },
+    {
+      "scripture": "John 14:27",
+      "prayer": "Gracious Lord, I place uncertainty in my faith before You and ask You to guide my response. Renew my strength for today and teach me to accept rest as a gift, not a failure. Give me a heart that can receive trust without rushing the work You are doing in me. I place this day in Your hands. Amen."
     }
   ],
   "Sadness": [
     {
-      "title": "A Prayer for Sadness",
-      "prayer": "Father, You know the sadness I cannot always explain. Please comfort me, renew my strength, and remind me that difficult days do not define my whole life. Amen.",
-      "scripture": "Matthew 5:4",
-      "encouragement": "Your tears matter, and you deserve compassion."
-    }
-  ],
-  "Depression": [
-    {
-      "title": "A Prayer for Heavy Days",
-      "prayer": "God, today feels heavier than I can explain. Please meet me with compassion. Give me strength to take one small step, help me reach for support, and remind me that my life has value. Amen.",
-      "scripture": "Psalm 40:1-3",
-      "encouragement": "You deserve support and care. You do not have to face this alone."
-    }
-  ],
-  "Rejection": [
-    {
-      "title": "A Prayer When I Feel Rejected",
-      "prayer": "Lord, heal the hurt of feeling unwanted or overlooked. Remind me that my worth is not decided by another person's acceptance. Help me rest in Your love. Amen.",
-      "scripture": "Romans 8:38-39",
-      "encouragement": "Someone else's rejection does not determine your worth."
-    }
-  ],
-  "Heartbreak": [
-    {
-      "title": "A Prayer for a Broken Heart",
-      "prayer": "Father, You see the pieces of my heart. Help me grieve honestly, release what I cannot change, and find healing one day at a time. Lead me toward hope again. Amen.",
-      "scripture": "Psalm 147:3",
-      "encouragement": "Healing does not have to happen all at once."
-    }
-  ],
-  "Doubt": [
-    {
-      "title": "A Prayer in Times of Doubt",
-      "prayer": "God, when questions fill my mind, meet me with patience and understanding. Help me seek truth, keep my heart open, and grow in trust as I walk with You. Amen.",
-      "scripture": "Mark 9:24",
-      "encouragement": "You can bring your honest questions to God."
-    }
-  ],
-  "Shame": [
-    {
-      "title": "A Prayer to Release Shame",
-      "prayer": "Father, help me stop defining myself by my past. Teach me to receive Your grace, learn from my mistakes, and walk forward with a renewed heart. Amen.",
-      "scripture": "Romans 8:1",
-      "encouragement": "Your past does not have to be your identity."
-    }
-  ],
-  "Guilt": [
-    {
-      "title": "A Prayer for Forgiveness",
-      "prayer": "Merciful God, I bring my mistakes before You. Help me take responsibility, seek forgiveness where needed, and accept the mercy You offer. Guide me toward a better path. Amen.",
-      "scripture": "1 John 1:9",
-      "encouragement": "Honest repentance can open the door to a fresh start."
-    }
-  ],
-  "Frustration": [
-    {
-      "title": "A Prayer When I Feel Frustrated",
-      "prayer": "Lord, help me when things are not going as I hoped. Give me patience, clear thinking, and the wisdom to focus on what I can change. Amen.",
-      "scripture": "Galatians 6:9",
-      "encouragement": "A difficult moment does not mean your progress has stopped."
-    }
-  ],
-  "Bitterness": [
-    {
-      "title": "A Prayer to Let Go of Bitterness",
-      "prayer": "Father, You know the hurt I have been holding. Help me begin releasing resentment without pretending the pain never happened. Give me wisdom, healthy boundaries, and a heart that can heal. Amen.",
-      "scripture": "Ephesians 4:31-32",
-      "encouragement": "Healing can begin without denying what hurt you."
-    }
-  ],
-  "Jealousy": [
-    {
-      "title": "A Prayer for a Content Heart",
-      "prayer": "God, help me celebrate the blessings of others without forgetting the blessings in my own life. Remove comparison from my heart and teach me to trust Your plan for me. Amen.",
-      "scripture": "Galatians 6:4",
-      "encouragement": "Your journey does not have to look like anyone else's."
-    }
-  ],
-  "Envy": [
-    {
-      "title": "A Prayer Against Comparison",
-      "prayer": "Lord, turn my attention away from what I believe I lack. Help me appreciate what You have given me and work faithfully toward the good things You have placed on my heart. Amen.",
-      "scripture": "Hebrews 13:5",
-      "encouragement": "There is goodness in your own journey, too."
-    }
-  ],
-  "Overwhelm": [
-    {
-      "title": "A Prayer When Everything Feels Like Too Much",
-      "prayer": "Father, everything feels like it is happening at once. Help me slow down, prioritize what matters, and take one step at a time. Carry what is beyond my strength. Amen.",
-      "scripture": "Matthew 11:28",
-      "encouragement": "You are allowed to pause and take one step at a time."
-    }
-  ],
-  "Exhaustion": [
-    {
-      "title": "A Prayer for Rest",
-      "prayer": "Lord, I am tired in body, mind, and spirit. Help me rest without guilt. Restore my strength and show me what I can set down today. Amen.",
-      "scripture": "Matthew 11:28-29",
-      "encouragement": "Rest is not failure. Your body and heart need care."
-    }
-  ],
-  "Hopelessness": [
-    {
-      "title": "A Prayer When Hope Feels Far Away",
-      "prayer": "God, please meet me in this dark moment. Help me hold on, reach for someone I trust, and believe that this moment is not the end of my story. Amen.",
-      "scripture": "Lamentations 3:21-23",
-      "encouragement": "Please reach out to someone you trust when things feel unbearable. You matter."
-    }
-  ],
-  "Stress": [
-    {
-      "title": "A Prayer for Stressful Days",
-      "prayer": "Heavenly Father, help me release the pressure I have placed on myself. Give me wisdom for today's responsibilities and peace when I cannot do everything. Amen.",
-      "scripture": "1 Peter 5:7",
-      "encouragement": "You can do today's work without carrying every tomorrow."
-    }
-  ],
-  "Worry": [
-    {
-      "title": "A Prayer to Release Worry",
-      "prayer": "Father, I give You the concerns that keep returning to my mind. Help me focus on today, trust Your care, and remember that I am not facing life alone. Amen.",
-      "scripture": "Matthew 6:34",
-      "encouragement": "Take today one moment at a time."
-    }
-  ]
-}
+      "scripture": "Psalm 30:5",
+      "prayer": "Dear God, meet me honestly in this heavy season. Help me release the next small step one piece at a time and receive Your strength and support. Let strength and support shape the way I see myself, this situation, and the people around me. In Your name, Amen."
