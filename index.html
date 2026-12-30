@@ -2,1014 +2,127 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Dear God — daily prayers, Bible verses, faith-filled encouragement, and printable resources.">
-<meta name="robots" content="index,follow">
-<meta property="og:title" content="Dear God — Faith. Prayer. Peace.">
-<meta property="og:description" content="Daily prayers, Bible verses, and faith-filled resources to strengthen your faith and uplift your soul.">
-<meta name="theme-color" content="#f8f3e9">
-<title>Dear God — Faith. Prayer. Peace.</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="My Dear God — faith, prayer, peace, Bible study, daily encouragement, and devotional resources.">
+<title>My Dear God | Faith · Prayer · Peace</title>
 <style>
-:root{
-  --cream:#f8f3e9;
-  --paper:#fffdf8;
-  --ink:#171513;
-  --gold:#b88a3b;
-  --muted:#756c60;
-  --line:#e4d8c4;
-}
-*{box-sizing:border-box}
-body{
-  margin:0;
-  font-family:Georgia,"Times New Roman",serif;
-  background:var(--cream);
-  color:var(--ink)
-}
-a{text-decoration:none;color:inherit}
-top{
-  background:#111;
-  color:#fff;
-  padding:12px 6%;
-  text-align:center;
-  font:600 12px Arial;
-  letter-spacing:2px
-}
-header{
-  background:rgba(255,253,248,.96);
-  border-bottom:1px solid var(--line);
-  position:sticky;
-  top:0;
-  z-index:5
-}
-nav{
-  max-width:1180px;
-  margin:auto;
-  padding:20px 24px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:24px
-}
-.brand{font-size:30px;letter-spacing:1px}
-.brand small{
-  display:block;
-  color:var(--gold);
-  font:italic 13px Georgia;
-  letter-spacing:2px
-}
-.links{
-  display:flex;
-  gap:24px;
-  font:600 12px Arial;
-  letter-spacing:.8px
-}
-.links a:hover{color:var(--gold)}
-.hero{
-  max-width:1180px;
-  margin:0 auto;
-  padding:75px 24px 55px;
-  display:grid;
-  grid-template-columns:1.05fr .95fr;
-  gap:50px;
-  align-items:center
-}
-.eyebrow{
-  font:700 12px Arial;
-  letter-spacing:3px;
-  color:var(--gold);
-  text-transform:uppercase
-}
-h1{
-  font-size:clamp(48px,6vw,78px);
-  line-height:.95;
-  margin:18px 0
-}
-h1 em{font-weight:normal;color:var(--gold)}
-.hero p{
-  font:18px/1.7 Arial;
-  color:var(--muted);
-  max-width:560px
-}
-.btn{
-  display:inline-block;
-  background:#111;
-  color:#fff;
-  padding:15px 23px;
-  border-radius:3px;
-  font:700 12px Arial;
-  letter-spacing:1px;
-  margin-top:12px
-}
-.btn.gold{background:var(--gold)}
-.hero-art{
-  min-height:430px;
-  border-radius:220px 220px 12px 12px;
-  background:
-    radial-gradient(circle at 55% 25%,#ead8b8 0 12%,transparent 13%),
-    linear-gradient(145deg,#eee3d0,#d4c1a1);
-  position:relative;
-  overflow:hidden
-}
-.hero-art:after{
-  content:"";
-  position:absolute;
-  width:250px;
-  height:360px;
-  right:15%;
-  bottom:-60px;
-  border-radius:48% 48% 8% 8%;
-  background:linear-gradient(135deg,#25201d,#080706);
-  transform:rotate(4deg)
-}
-.quote{
-  position:absolute;
-  left:28px;
-  bottom:28px;
-  background:rgba(255,253,248,.92);
-  padding:22px;
-  max-width:280px;
-  font-style:italic;
-  line-height:1.5;
-  z-index:1
-}
-.cards{
-  max-width:1180px;
-  margin:auto;
-  padding:0 24px 70px;
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:16px
-}
-.card{
-  background:var(--paper);
-  border:1px solid var(--line);
-  padding:28px;
-  border-radius:8px
-}
-.icon{font-size:28px;color:var(--gold)}
-.card h3{margin:10px 0;font-size:21px}
-.card p{font:14px/1.6 Arial;color:var(--muted)}
-section{padding:70px 24px}
-.section-inner{max-width:1180px;margin:auto}
-.section-head{
-  text-align:center;
-  max-width:650px;
-  margin:0 auto 35px
-}
-.section-head h2{font-size:40px;margin:10px}
-.section-head p{font:15px/1.7 Arial;color:var(--muted)}
-.products{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:18px
-}
-.product{
-  background:var(--paper);
-  border:1px solid var(--line);
-  padding:14px;
-  border-radius:8px
-}
-.cover{
-  height:210px;
-  border-radius:5px;
-  background:linear-gradient(135deg,#eee3d0,#d5bf96);
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  font-size:24px;
-  font-style:italic;
-  padding:20px
-}
-.product h3{font-size:17px;margin:15px 4px 5px}
-.price{font:700 14px Arial;margin:0 4px 12px}
-.product .btn{width:100%;text-align:center;margin:0}
-.feeling{
-  background:#171513;
-  color:white
-}
-.feeling .section-head p{color:#cfc5b6}
-.feelings{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:12px
-}
-.feel{
-  border:1px solid #5a5043;
-  padding:20px;
-  text-align:center;
-  border-radius:7px;
-  font:14px Arial
-}
-.feel:hover{border-color:var(--gold)}
-.membership{background:#eee4d4}
-.membership-box{
-  max-width:760px;
-  margin:auto;
-  background:var(--paper);
-  padding:42px;
-  text-align:center;
-  border:1px solid var(--line);
-  border-radius:10px
-}
-.membership-box h2{font-size:42px;margin:10px}
-.checks{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:10px;
-  text-align:left;
-  margin:25px auto;
-  max-width:520px;
-  font:14px Arial
-}
-.checks div:before{
-  content:"✓";
-  color:var(--gold);
-  font-weight:bold;
-  margin-right:8px
-}
-.footer{
-  background:#111;
-  color:#fff;
-  padding:45px 24px;
-  text-align:center
-}
-.footer .brand{color:#fff}
-.footer p{font:13px Arial;color:#bdb4a8}
-.signup{
-  max-width:760px;
-  margin:28px auto 0;
-  background:#fffdf8;
-  border:1px solid #e4d8c4;
-  padding:28px;
-  border-radius:10px
-}
-.signup h3{margin:0 0 8px;font-size:25px}
-.signup p{font:14px/1.6 Arial;color:#756c60}
-.signup form{display:flex;gap:10px;margin-top:16px}
-.signup input{
-  flex:1;
-  padding:15px;
-  border:1px solid #d8cbb7;
-  border-radius:4px;
-  font-size:15px
-}
-.signup button{
-  border:0;
-  cursor:pointer;
-  background:#111;
-  color:#fff;
-  padding:15px 20px;
-  border-radius:4px;
-  font:700 12px Arial;
-  letter-spacing:1px
-}
-.notice{
-  display:none;
-  margin-top:12px;
-  color:#7b5a20;
-  font:600 13px Arial
-}
-.checkout-note{
-  font:12px Arial;
-  color:#756c60;
-  margin-top:10px
-}
-.cart{
-  position:fixed;
-  right:20px;
-  bottom:20px;
-  background:#111;
-  color:#fff;
-  padding:14px 18px;
-  border-radius:30px;
-  font:700 12px Arial;
-  z-index:10;
-  box-shadow:0 8px 25px rgba(0,0,0,.18)
-}
-.cart span{
-  background:#b88a3b;
-  padding:3px 7px;
-  border-radius:10px;
-  margin-left:6px
-}
-@media(max-width:850px){
-  .links{display:none}
-  .hero{grid-template-columns:1fr}
-  .hero-art{min-height:330px}
-  .cards,.products{grid-template-columns:1fr 1fr}
-  .feelings{grid-template-columns:1fr 1fr}
-}
-@media(max-width:520px){
-  .cards,.products,.checks{grid-template-columns:1fr}
-  .hero{padding-top:45px}
-  h1{font-size:48px}
-  .membership-box{padding:28px 20px}
-  .signup form{flex-direction:column}
-}
+:root{--green:#123b27;--green2:#205337;--gold:#c99b3d;--gold2:#e8d39b;--cream:#fff8e9;--paper:#fffdf6;--ink:#352314;--muted:#655b4c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:#f5ead4}
+a{color:inherit;text-decoration:none}button,input{font:inherit}
+.topline{background:var(--green);color:#f9e9bd;text-align:center;padding:9px 14px;font:700 10px Arial,sans-serif;letter-spacing:2.5px}
+header{position:sticky;top:0;z-index:20;background:linear-gradient(90deg,#092b1c,#17452d,#092b1c);border-bottom:4px double var(--gold);box-shadow:0 4px 14px #0003}
+.brand{min-height:150px;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden;padding:20px;background:radial-gradient(ellipse at center,#fce8b2 0,#d7a64e 38%,#1b472e 39%,#0b2c1d 100%)}
+.brand:before,.brand:after{content:"✿  ❧  ✧  ❧  ✿";position:absolute;top:48px;color:#f7e8c0;font-size:25px;letter-spacing:12px;opacity:.9}
+.brand:before{left:2%}.brand:after{right:2%}
+.brand h1{margin:0;color:#fff0bd;font-size:clamp(40px,6vw,72px);font-weight:400;font-style:italic;text-shadow:2px 3px 4px #351d06;line-height:1}
+.brand h1 span{display:block;font:700 13px Arial,sans-serif;letter-spacing:5px;margin-top:13px;color:#fff7df}
+nav{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:0;background:#0c321f;border-top:1px solid var(--gold);padding:8px 10px}
+nav a{color:#fff8e8;padding:10px 13px;font-size:14px;font-weight:bold;border-right:1px solid #b98a36}nav a:hover{color:#f1cd75;background:#ffffff12}
+main{overflow:hidden}.hero{max-width:1250px;margin:18px auto 20px;padding:0 18px;display:grid;grid-template-columns:1fr 1fr;gap:15px;align-items:stretch}
+.hero-art{min-height:330px;border:5px double var(--gold);border-radius:8px;background:linear-gradient(0deg,#102d1db0,#102d1d00 65%),radial-gradient(ellipse at 50% 0%,#ffe9a7,#c88b3b 38%,#345a38 70%,#102b1c);display:flex;align-items:end;justify-content:center;padding:25px;text-align:center;color:#fff3ce;position:relative;box-shadow:0 7px 18px #3b2b1430}
+.hero-art:before{content:"✝";position:absolute;top:22px;left:25px;font-size:64px;color:#f4d47e;text-shadow:0 2px 5px #402707}
+.hero-art .artquote{font-style:italic;font-size:23px;text-shadow:1px 2px 3px #000;max-width:430px}
+.welcome{background:var(--cream);border:6px double var(--gold);outline:1px solid #f8e4ad;outline-offset:-15px;border-radius:12px;padding:40px 30px;display:flex;flex-direction:column;justify-content:center;text-align:center;box-shadow:0 7px 18px #3b2b1430}
+.welcome .script{font-style:italic;font-size:clamp(34px,4.5vw,58px);line-height:1.05;color:#482a12}.heart{color:var(--gold);font-size:28px;margin:12px}
+.welcome h2{font-size:27px;font-style:italic;color:var(--green);margin:0 0 12px}.welcome p{font-size:17px;line-height:1.55;margin:0}
+.btn{display:inline-block;background:linear-gradient(#17603a,#0d3c25);border:2px solid var(--gold);border-radius:24px;color:#fff9e9;padding:11px 19px;font-weight:bold;box-shadow:0 3px 5px #0002;cursor:pointer}.btn:hover{filter:brightness(1.12)}
+.features{max-width:1250px;margin:0 auto;padding:0 18px 28px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.feature,.tile,.product,.didbox{background:var(--paper);border:5px double var(--gold);outline:1px solid #e8d39b;outline-offset:-11px;box-shadow:0 5px 13px #51330e20;position:relative;text-align:center;padding:24px 20px}
+.feature .icon{font-size:35px;color:var(--gold)}h2{font-size:34px;font-weight:400;font-style:italic;color:#482a12;margin:8px 0 12px}.feature p{font-size:16px;line-height:1.5;min-height:48px}.feature .btn{margin-top:8px}
+.tiles{max-width:1250px;margin:0 auto;padding:0 18px 50px;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.tile{padding:18px 8px;color:var(--green);font-weight:bold;font-size:18px}.tile .icon{display:block;font-size:34px;color:var(--gold);margin-bottom:6px}
+section.content{padding:58px 18px}.inner{max-width:1160px;margin:auto}.sectionhead{text-align:center;max-width:760px;margin:0 auto 30px}.eyebrow{font:700 11px Arial,sans-serif;letter-spacing:3px;color:#a47727;text-transform:uppercase}.sectionhead p{font:15px/1.7 Arial,sans-serif;color:var(--muted)}
+.did-section{background:linear-gradient(135deg,#ead9b8,#fff8e9 50%,#e7d4ad)}
+.didbox{max-width:900px;margin:auto;padding:32px 36px}.fact-label{font:700 11px Arial,sans-serif;letter-spacing:3px;color:#9a7027}.fact{font-size:25px;line-height:1.45;color:var(--green);font-style:italic;margin:15px 0}.factref{font-weight:bold;color:#79551d}.factnote{font:13px/1.6 Arial,sans-serif;color:var(--muted);margin:15px 0 20px}
+.shop{background:#f6eddd}.products{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.product{padding:16px}.cover{height:190px;background:linear-gradient(145deg,#1d5437,#0b2c1c);border:3px solid var(--gold2);outline:1px solid var(--gold);outline-offset:-9px;color:#f7e5b4;display:flex;align-items:center;justify-content:center;padding:20px;font-style:italic;font-size:24px;line-height:1.35}.product h3{font-size:18px;color:var(--green);min-height:44px}.price{font:700 16px Arial,sans-serif;color:#966b22}.product .btn{width:100%;font-size:12px}
+.feeling{background:linear-gradient(135deg,#0b2d1d,#20583a);color:#fff8e9;border-top:5px double var(--gold);border-bottom:5px double var(--gold)}.feeling h2{color:#fff1ca}.feeling .sectionhead p{color:#e8ddc6}.feelings{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.feel{padding:14px;border:1px solid var(--gold);background:#ffffff10;color:#fff8e9;cursor:pointer}.feel:hover{background:#ffffff25}.result{margin-top:18px;background:var(--cream);color:var(--ink);padding:22px;border:2px solid var(--gold);text-align:center;line-height:1.6}
+.free{background:#eadfc9}.signup{max-width:780px;margin:auto;background:var(--paper);border:5px double var(--gold);padding:35px;text-align:center}.signup p{font:15px/1.7 Arial,sans-serif;color:var(--muted)}.signupform{display:flex;gap:9px;margin:18px auto 0;max-width:560px}.signupform input{flex:1;min-width:0;padding:13px;border:1px solid var(--gold2)}.status,.small{font:12px/1.6 Arial,sans-serif;color:var(--muted);margin-top:12px}
+.membership{background:linear-gradient(135deg,#d9c69f,#fff7e8)}.memberbox{max-width:780px;margin:auto;padding:36px;background:var(--paper);border:5px double var(--gold);text-align:center}.benefits{display:grid;grid-template-columns:1fr 1fr;gap:12px;text-align:left;max-width:530px;margin:24px auto;font:14px Arial,sans-serif;color:var(--muted)}.benefits div:before{content:"✦ ";color:var(--gold)}
+footer{background:#0a2a1b;color:#f7e9c6;text-align:center;padding:38px 20px;border-top:5px double var(--gold)}footer .footbrand{font-style:italic;font-size:35px}footer p{font:13px/1.7 Arial,sans-serif;color:#e1d5bb}
+@media(max-width:850px){.hero{grid-template-columns:1fr}.hero-art{min-height:240px}.features{grid-template-columns:1fr 1fr}.products{grid-template-columns:1fr 1fr}.tiles{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.brand{min-height:120px}.brand:before,.brand:after{display:none}nav a{font-size:12px;padding:8px}.features,.products{grid-template-columns:1fr}.tiles{grid-template-columns:1fr 1fr}.feelings{grid-template-columns:1fr 1fr}.signupform{flex-direction:column}.didbox{padding:25px 20px}.welcome{padding:34px 20px}.benefits{grid-template-columns:1fr}}
 </style>
 </head>
-
 <body>
-
-<div class="top">
-A PEACEFUL SPACE TO GROW IN FAITH &amp; ENCOURAGE YOUR HEART
-</div>
-
+<div class="topline">FAITH • PRAYER • PEACE — ENCOURAGEMENT FOR EVERY SEASON OF LIFE</div>
 <header>
-<nav>
-<a class="brand" href="#">
-Dear God
-<small>Faith. Prayer. Peace.</small>
-</a>
-
-<div class="links">
-<a href="#prayers">PRAYERS</a>
-<a href="#verses">VERSES</a>
-<a href="#shop">SHOP</a>
-<a href="#membership">MEMBERSHIP</a>
-<a href="#about">ABOUT</a>
-</div>
-</nav>
+  <div class="brand"><h1>My Dear God<span>✦ FAITH  ·  PRAYER  ·  PEACE ✦</span></h1></div>
+  <nav aria-label="Main navigation">
+    <a href="#home">⌂ Home</a><a href="#prayer">♧ Prayers</a><a href="#verse">▤ Verses</a><a href="#did-you-know">✧ Did You Know?</a><a href="#bible-study">✝ Bible Study</a><a href="#names">♛ Names of God</a><a href="#prayer-cards">▧ Prayer Cards</a><a href="#shop">🛒 Shop</a><a href="#membership">♟ Membership</a>
+  </nav>
 </header>
-
-<main>
-
+<main id="home">
 <section class="hero">
-<div>
-<div class="eyebrow">Daily encouragement</div>
-
-<h1>
-You are never alone.<br>
-<em>God is always with you.</em>
-</h1>
-
-<p>
-Daily prayers, Bible verses, and faith-filled resources to strengthen your faith and uplift your soul.
-</p>
-
-<a class="btn" href="#prayers">START YOUR JOURNEY</a>
-</div>
-
-<div class="hero-art">
-<div class="quote">
-“Be still, and know that I am God.”
-<br>
-<small>— Psalm 46:10</small>
-</div>
-</div>
+  <div class="hero-art"><div class="artquote">“Be strong and courageous. Do not be afraid… for the Lord your God is with you.”<br><strong>Joshua 1:9</strong></div></div>
+  <div class="welcome"><div class="script">Welcome to<br>My Dear God</div><div class="heart">❧ ♥ ❧</div><h2>Faith for every season of life.</h2><p>A place for prayer, encouragement, Bible study, and discovering God’s Word.</p></div>
 </section>
-
-<div class="cards">
-
-<article class="card" id="verses">
-<div class="icon">♡</div>
-<h3>Verse of the Day</h3>
-<div id="verseBox" style="margin:15px 0;padding:18px;background:#fffdf8;border:1px solid #e4d8c4;border-radius:8px;">
-<strong>Today's Scripture</strong>
-<p id="verseText">Loading today's verse...</p>
-<small id="verseRef"></small>
-<p id="verseEncouragement"></p>
-</div>
-<a class="btn" href="javascript:showVerse();">READ TODAY'S VERSE</a>
-</article>
-
-<article class="card" id="prayers">
-<div class="icon">✦</div>
-<h3>Daily Prayer</h3>
-<p>
-Start your day with a purposeful prayer for peace, strength, gratitude, and hope.
-</p>
-<a class="btn" href="#dailyPrayerResult" onclick="showDailyPrayer(); return false;">PRAY WITH US</a>
-<div id="dailyPrayerResult" style="background:#fffdf8;color:#171513;border:1px solid #e4d8c4;border-radius:8px;padding:25px;text-align:center;margin-top:20px;" hidden>
-</div>
-</article>
-
-<article class="card">
-<div class="icon">♡</div>
-<h3>How Are You Feeling?</h3>
-<p>
-Choose how you feel and discover a prayer and Scripture for that moment.
-</p>
-<a class="btn" href="#feeling">FIND YOUR PRAYER</a>
-</article>
-
-</div>
-
-<section id="shop">
-<div class="section-inner">
-
-<div class="section-head">
-<div class="eyebrow">Faith-filled resources</div>
-<h2>Shop the Collection</h2>
-<p>
-Beautiful digital resources you can use privately, print at home, or give as encouragement to someone you love.
-</p>
-</div>
-
-<div class="products">
-
-<article class="product">
-<div class="cover">Prayer<br>Journal</div>
-<h3>Printable Prayer Journal</h3>
-<p class="price">$9.99</p>
-<a class="btn" href="#" onclick="addToCart('Printable Prayer Journal', 9.99); return false;">ADD TO CART</a>
-</article>
-
-<article class="product">
-<div class="cover">30 Days<br>of Prayers</div>
-<h3>30 Days of Prayers eBook</h3>
-<p class="price">$7.99</p>
-<a class="btn" href="#">ADD TO CART</a>
-</article>
-
-<article class="product">
-<div class="cover">Trust<br>in the Lord</div>
-<h3>Bible Verse Wall Art</h3>
-<p class="price">$4.99</p>
-<a class="btn" href="#">ADD TO CART</a>
-</article>
-
-<article class="product">
-<div class="cover">Daily<br>Devotional</div>
-<h3>Daily Devotional Journal</h3>
-<p class="price">$12.99</p>
-<a class="btn" href="#">ADD TO CART</a>
-</article>
-
-</div>
-</div>
+<section class="features">
+  <article class="feature" id="prayer"><div class="icon">🙏</div><h2>Daily Prayer</h2><p>A heartfelt prayer to draw you closer to God today.</p><a class="btn" href="#daily-prayer">Read Today’s Prayer →</a></article>
+  <article class="feature" id="verse"><div class="icon">📖</div><h2>Verse of the Day</h2><p>“Be strong and courageous. Do not be afraid… for the Lord your God is with you.”<br><strong>Joshua 1:9</strong></p><a class="btn" href="#bible-study">Read More →</a></article>
+  <article class="feature"><div class="icon">💡</div><h2>Did You Know?</h2><p>A surprising Bible discovery to deepen your faith and understanding.</p><a class="btn" href="#did-you-know">Explore Today’s Discovery →</a></article>
 </section>
-
-<section class="feeling" id="feeling">
-
-<div class="section-head">
-<div class="eyebrow">A prayer for this moment</div>
-<h2>How Are You Feeling Today?</h2>
-<p>
-Choose a feeling below to find encouragement and Scripture.
-</p>
-</div>
-
-<div class="section-inner feelings">
-
-<button class="feel" type="button" onclick="showFeeling('Anxious')">😰 Anxious</button>
-<button class="feel" type="button" onclick="showFeeling('Sad')">😢 Sad</button>
-<button class="feel" type="button" onclick="showFeeling('Lonely')">🥺 Lonely</button>
-<div id="feelingResult" style="width:100%;box-sizing:border-box;grid-column:1/-1;grid-row:2;background:#fffdf8;color:#171513;border:1px solid #e4d8c4;border-radius:8px;padding:25px;text-align:center;margin-top:25px;" hidden></div>
-<button class="feel" type="button" onclick="showFeeling('Overwhelmed')">✦ Overwhelmed</button>
-<button class="feel" type="button" onclick="showFeeling('Thankful')">♡ Thankful</button>
-<button class="feel" type="button" onclick="showFeeling('Faithful')">✦ Faithful</button>
-<button class="feel" type="button" onclick="showFeeling('Hopeful')">♡ Hopeful</button>
-<button class="feel" type="button" onclick="showFeeling('Angry')">☼ Angry</button>
-
-</div>
+<section class="tiles" aria-label="Explore My Dear God">
+  <a class="tile" id="bible-study" href="#did-you-know"><span class="icon">📖</span>Bible<br>Study</a>
+  <a class="tile" id="names" href="#names-of-god"><span class="icon">♛</span>Names of God</a>
+  <a class="tile" id="prayer-cards" href="#free-journal"><span class="icon">🃏</span>Prayer<br>Cards</a>
+  <a class="tile" href="#shop"><span class="icon">🎁</span>Shop</a>
+  <a class="tile" href="#membership"><span class="icon">👥</span>Membership</a>
 </section>
-<section id="names-of-god" style="background:#f8f3e9;">
-<div class="section-inner">
-
-<div class="section-head">
-<div class="eyebrow">Know His Name</div>
-<h2>Names of God</h2>
-<p>
-Discover the names of God and the beautiful ways Scripture reveals who He is.
-</p>
-</div>
-
-<div class="feelings" style="margin-bottom:25px;">
-<button class="feel" type="button" onclick="showGodName(0)">Elohim</button>
-<button class="feel" type="button" onclick="showGodName(1)">Yahweh</button>
-<button class="feel" type="button" onclick="showGodName(2)">Adonai</button>
-<button class="feel" type="button" onclick="showGodName(3)">El Shaddai</button>
-<button class="feel" type="button" onclick="showGodName(4)">El Roi</button>
-<button class="feel" type="button" onclick="showGodName(5)">Jehovah Jireh</button>
-<button class="feel" type="button" onclick="showGodName(6)">Jehovah Rapha</button>
-<button class="feel" type="button" onclick="showGodName(7)">Jehovah Shalom</button>
-<button class="feel" type="button" onclick="showGodName(8)">Jehovah Nissi</button>
-<button class="feel" type="button" onclick="showGodName(9)">Jehovah Rohi</button>
-<button class="feel" type="button" onclick="showGodName(10)">Immanuel</button>
-<button class="feel" type="button" onclick="showGodName(11)">Abba</button>
-</div>
-
-<div id="nameResult" style="background:#fffdf8;border:1px solid #e4d8c4;border-radius:8px;padding:25px;text-align:center;" hidden></div>
-
-</div>
+<section class="content did-section" id="did-you-know">
+ <div class="inner">
+  <div class="sectionhead"><div class="eyebrow">Discover something new in God’s Word</div><h2>Did You Know?</h2><p>Short Bible discoveries with Scripture references to help you explore the people, places, customs, and details found in the Bible.</p></div>
+  <article class="didbox">
+   <div class="fact-label">TODAY’S BIBLE DISCOVERY</div>
+   <div class="fact">The word “Selah,” found in many Psalms, is commonly understood as a musical or liturgical instruction. It invites readers to pause and reflect.</div>
+   <div class="factref">Psalm 3:4, 8</div>
+   <p class="factnote">Take a moment to pause over the words you have read. What truth do you want to carry with you today?</p>
+   <a class="btn" href="#bible-study">Explore Bible Study →</a>
+  </article>
+ </div>
 </section>
-<section>
-
-<div class="signup">
-
-<div class="eyebrow">A free gift for you</div>
-
-<h3>Get the Free Prayer Journal</h3>
-
-<p>
-Join the Dear God community and receive encouragement, prayers, and your free printable prayer journal.
-</p>
-
-<form onsubmit="signupEmail(event)">
-<input
-type="email"
-name="email"
-placeholder="Your email address"
-aria-label="Email address"
-required
->
-
-<button type="submit">GET MY FREE JOURNAL</button>
-</form>
-
-<div class="notice" id="signupNotice"></div>
-
-<div class="checkout-note">
-No spam. Just faith-filled encouragement.
-</div>
-
-</div>
-
+<section class="content" id="daily-prayer">
+ <div class="inner sectionhead"><div class="eyebrow">A moment with God</div><h2>Today’s Prayer</h2><p>Dear God, thank You for meeting me in every season. Help me slow down, hear Your voice, and walk in the courage and peace You provide. Guide my choices, strengthen my faith, and remind me that I am never walking alone. Amen.</p></div>
 </section>
-
-<section class="membership" id="membership">
-
-<div class="membership-box">
-
-<div class="eyebrow">The Faith Circle</div>
-
-<h2>
-Grow Deeper in Your Relationship With God
-</h2>
-
-<p>
-Exclusive prayers, devotionals, Bible studies, and new resources delivered to members.
-</p>
-
-<div class="checks">
-
-<div>Daily prayers &amp; devotionals</div>
-<div>Exclusive Bible studies</div>
-<div>Printable resources</div>
-<div>Members-only content</div>
-<div>Early access to new products</div>
-<div>Cancel anytime</div>
-
-</div>
-
-<h3>$7.99 / month</h3>
-
-<a
-class="btn gold"
-href="#"
-onclick="joinMembership(); return false;"
->
-JOIN THE FAITH CIRCLE
-</a>
-
-</div>
-</section>
-
+<section class="content shop" id="shop"><div class="inner">
+ <div class="sectionhead"><div class="eyebrow">The My Dear God collection</div><h2>Faith-Filled Digital Products</h2><p>Encouragement and devotional resources created to support your time with God.</p></div>
+ <div class="products">
+  <article class="product"><div class="cover">Printable<br>Prayer Journal</div><h3>Printable Prayer Journal</h3><p class="price">$9.99</p><a class="btn" href="#checkout-note">PURCHASE</a></article>
+  <article class="product"><div class="cover">30 Days<br>of Prayers</div><h3>30 Days of Prayers</h3><p class="price">$7.99</p><a class="btn" href="#checkout-note">PURCHASE</a></article>
+  <article class="product"><div class="cover">Bible Verse<br>Wall Art</div><h3>Bible Verse Wall Art</h3><p class="price">$4.99</p><a class="btn" href="#checkout-note">PURCHASE</a></article>
+  <article class="product"><div class="cover">Daily<br>Devotional Journal</div><h3>Daily Devotional Journal</h3><p class="price">$12.99</p><a class="btn" href="#checkout-note">PURCHASE</a></article>
+ </div>
+ <p id="checkout-note" class="small" style="text-align:center">Stripe checkout links still need to be connected before purchases can be completed.</p>
+</div></section>
+<section class="content feeling" id="feeling"><div class="inner">
+ <div class="sectionhead"><div class="eyebrow">A prayer for this moment</div><h2>How Are You Feeling Today?</h2><p>Choose a feeling to receive a related Scripture and prayer.</p></div>
+ <div class="feelings">
+  <button class="feel" onclick="showFeeling('Anxious')">Anxious</button><button class="feel" onclick="showFeeling('Sad')">Sad</button><button class="feel" onclick="showFeeling('Lonely')">Lonely</button><button class="feel" onclick="showFeeling('Overwhelmed')">Overwhelmed</button><button class="feel" onclick="showFeeling('Thankful')">Thankful</button><button class="feel" onclick="showFeeling('Hopeful')">Hopeful</button><button class="feel" onclick="showFeeling('Afraid')">Afraid</button><button class="feel" onclick="showFeeling('Weary')">Weary</button>
+ </div><div id="feelingResult" class="result" hidden aria-live="polite"></div>
+</div></section>
+<section class="content free" id="free-journal"><div class="inner">
+ <div class="signup"><div class="eyebrow">A free gift for you</div><h2>Your Free Prayer Journal</h2><p>Download the Dear God 30-page prayer journal at no cost. Email delivery can also be enabled once the email service is connected.</p>
+  <a class="btn" href="Dear_God_30_Page_Prayer_Journal.pdf" download>DOWNLOAD FREE JOURNAL</a>
+  <form class="signupform" onsubmit="requestEmailCopy(event)"><input type="email" name="email" placeholder="Your email address" aria-label="Your email address" required><button class="btn" type="submit">EMAIL ME A COPY</button></form>
+  <div class="status" id="emailStatus" aria-live="polite"></div><div class="small">The download button requires Dear_God_30_Page_Prayer_Journal.pdf to be uploaded beside this page. Email delivery is not connected yet; this form does not submit or store your address.</div>
+ </div>
+</div></section>
+<section class="content membership" id="membership"><div class="inner"><div class="memberbox"><div class="eyebrow">The Faith Circle</div><h2>Grow Deeper in Your Walk with God</h2><p>A space for ongoing encouragement, prayer, and faith-filled resources.</p><div class="benefits"><div>Daily prayers and devotionals</div><div>Exclusive Bible studies</div><div>Printable resources</div><div>Members-only encouragement</div><div>Early access to new products</div><div>Cancel anytime</div></div><h2 style="font-size:26px;color:#9b7028">$7.99 / month</h2><a class="btn" href="#checkout-note">JOIN THE FAITH CIRCLE</a><p class="small">Membership checkout still needs to be connected.</p></div></div></section>
+<section class="content" id="names-of-god"><div class="inner sectionhead"><div class="eyebrow">Know Him more</div><h2>Names of God</h2><p>Explore the names and titles used in Scripture and reflect on what they reveal about God’s character. More study entries can be added to this section.</p></div></section>
 </main>
-
-<footer class="footer" id="about">
-
-<div class="brand">
-Dear God
-<small>Faith. Prayer. Peace.</small>
-</div>
-
-<p>
-Helping you grow closer to God — one prayer, one verse, one day at a time.
-</p>
-
-<p>
-© 2026 Dear God. All rights reserved.
-</p>
-
-</footer>
-
-<style>
-</style>
-
+<footer><div class="footbrand">My Dear God</div><p>FAITH · PRAYER · PEACE</p><p>A place for prayer, encouragement, Bible study, and discovering God’s Word.</p><p>© 2026 My Dear God. All rights reserved.</p></footer>
 <script>
-
-const MEMBERSHIP_PAYMENT_LINK = "";
-
-const EMAIL_SIGNUP_ENDPOINT = "";
-
-const cart = [];
-
-function addToCart(name, price) {
-cart.push({name, price});
-updateCart();
-alert(name + " was added to your cart.");
-}
-
-function updateCart() {
-document.getElementById("cartCount").textContent = cart.length;
-}
-
-function openCart() {
-
-if (!cart.length) {
-alert("Your cart is empty.");
-return;
-}
-
-const total = cart.reduce(
-(sum, item) => sum + item.price,
-0
-);
-
-const items = cart.map(
-i => "• " + i.name + " — $" + i.price.toFixed(2)
-).join("\n");
-
-alert(
-"Your cart:\n\n" +
-items +
-"\n\nTotal: $" +
-total.toFixed(2) +
-"\n\nTo accept real payments, connect these products to Stripe or Shopify."
-);
-
-}
-
-function joinMembership() {
-
-if (
-MEMBERSHIP_PAYMENT_LINK &&
-!MEMBERSHIP_PAYMENT_LINK.includes("PASTE_")
-) {
-
-window.location.href = MEMBERSHIP_PAYMENT_LINK;
-
-} else {
-
-alert(
-"Membership checkout is not connected yet. Add your LIVE Stripe Payment Link before launch."
-);
-
-}
-
-}
-
-async function signupEmail(event) {
-
-event.preventDefault();
-
-const form = event.target;
-const email = form.email.value.trim();
-const notice = document.getElementById("signupNotice");
-
-if (!email) return;
-
-if (EMAIL_SIGNUP_ENDPOINT) {
-
-try {
-
-const response = await fetch(
-EMAIL_SIGNUP_ENDPOINT,
-{
-method:"POST",
-headers:{
-"Content-Type":"application/json"
-},
-body:JSON.stringify({email})
-}
-);
-
-if (!response.ok) {
-throw new Error("Signup failed");
-}
-
-} catch(e) {
-
-notice.textContent =
-"We couldn't complete the signup. Please try again.";
-
-notice.style.display = "block";
-
-return;
-
-}
-
-} else {
-
-const saved =
-JSON.parse(
-localStorage.getItem("dearGodEmails") || "[]"
-);
-
-if (!saved.includes(email)) {
-saved.push(email);
-}
-
-localStorage.setItem(
-"dearGodEmails",
-JSON.stringify(saved)
-);
-
-}
-
-notice.textContent =
-"You're signed up! Watch your inbox for your free prayer resource.";
-
-notice.style.display = "block";
-
-form.reset();
-
-}
-
-document.addEventListener(
-"DOMContentLoaded",
-() => {
-
-document.querySelectorAll(
-".product .btn"
-).forEach((button,index) => {
-
-const products = [
-
-[
-"Printable Prayer Journal",
-9.99
-],
-
-[
-"30 Days of Prayers eBook",
-7.99
-],
-
-[
-"Bible Verse Wall Art",
-4.99
-],
-
-[
-"Daily Devotional Journal",
-12.99
-]
-
-];
-
-button.onclick = (e) => {
-
-e.preventDefault();
-
-addToCart(
-products[index][0],
-products[index][1]
-);
-
+const prayerLibrary={
+Anxious:["Philippians 4:6–7","Dear God, quiet the thoughts racing through my mind. Help me place each worry in Your hands and receive the peace You promise. Amen."],
+Sad:["Psalm 34:18","Dear God, meet me in this sadness. Remind me that You see me, love me, and stay close when my heart feels heavy. Amen."],
+Lonely:["Deuteronomy 31:8","Dear God, remind me that I am not abandoned. Let me feel Your presence and guide me toward loving, healthy connection. Amen."],
+Overwhelmed:["Matthew 11:28","Dear God, I bring You everything that feels too heavy. Help me rest, take one step at a time, and trust You with the rest. Amen."],
+Thankful:["1 Thessalonians 5:18","Dear God, open my eyes to the blessings around me. Keep my heart grateful for what You have done and what You are doing. Amen."],
+Hopeful:["Romans 15:13","Dear God, fill me with hope and steady my faith. Help me look toward tomorrow with confidence in Your goodness. Amen."],
+Afraid:["Isaiah 41:10","Dear God, when fear rises, remind me that You are with me. Give me courage for the next step. Amen."],
+Weary:["Isaiah 40:31","Dear God, renew my strength. Help me rest without guilt and remember that I do not have to carry everything alone. Amen."]
 };
-
-});
-
-}
-);
-const namesOfGod = [
-  {
-    name:"Elohim",
-    meaning:"God, Creator and Mighty One",
-    ref:"Genesis 1:1",
-    verse:"In the beginning, God created the heavens and the earth."
-  },
-  {
-    name:"Yahweh",
-    meaning:"The LORD; the self-existent God",
-    ref:"Exodus 3:14",
-    verse:"I AM WHO I AM."
-  },
-  {
-    name:"Adonai",
-    meaning:"Lord and Master",
-    ref:"Psalm 8:1",
-    verse:"O LORD, our Lord, how majestic is your name in all the earth!"
-  },
-  {
-    name:"El Shaddai",
-    meaning:"God Almighty",
-    ref:"Genesis 17:1",
-    verse:"I am God Almighty; walk before me, and be blameless."
-  },
-  {
-    name:"El Roi",
-    meaning:"The God Who Sees Me",
-    ref:"Genesis 16:13",
-    verse:"You are a God of seeing."
-  },
-  {
-    name:"Jehovah Jireh",
-    meaning:"The LORD Will Provide",
-    ref:"Genesis 22:14",
-    verse:"The LORD will provide."
-  },
-  {
-    name:"Jehovah Rapha",
-    meaning:"The LORD Who Heals",
-    ref:"Exodus 15:26",
-    verse:"I am the LORD, your healer."
-  },
-  {
-    name:"Jehovah Shalom",
-    meaning:"The LORD Is Peace",
-    ref:"Judges 6:24",
-    verse:"The LORD Is Peace."
-  },
-  {
-    name:"Jehovah Nissi",
-    meaning:"The LORD Is My Banner",
-    ref:"Exodus 17:15",
-    verse:"The LORD is my banner."
-  },
-  {
-    name:"Jehovah Rohi",
-    meaning:"The LORD Is My Shepherd",
-    ref:"Psalm 23:1",
-    verse:"The LORD is my shepherd; I shall not want."
-  },
-  {
-    name:"Immanuel",
-    meaning:"God With Us",
-    ref:"Matthew 1:23",
-    verse:"They shall call his name Immanuel, which means, God with us."
-  },
-  {
-    name:"Abba",
-    meaning:"Father",
-    ref:"Romans 8:15",
-    verse:"We cry, Abba! Father!"
-  }
-];
-
-function showGodName(index) {
-  const god = namesOfGod[index];
-  const box = document.getElementById("nameResult");
-
-  if (!box || !god) return;
-
-  box.hidden = false;
-
-  box.innerHTML =
-    "<h3>" + god.name + "</h3>" +
-    "<p><strong>" + god.meaning + "</strong></p>" +
-    "<p><em>“" + god.verse + "”</em><br>" +
-    "<strong>— " + god.ref + "</strong></p>" +
-    "<p>Take a moment to reflect on what this name of God means for you today.</p>";
-
-  box.scrollIntoView({
-    behavior:"smooth",
-    block:"center"
-  });
-}
+function showFeeling(feeling){const item=prayerLibrary[feeling],box=document.getElementById("feelingResult");box.hidden=false;box.innerHTML="<h3>"+feeling+"</h3><p><strong>"+item[0]+"</strong></p><p>"+item[1]+"</p>";}
+function requestEmailCopy(event){event.preventDefault();document.getElementById("emailStatus").textContent="Email delivery is not connected yet, so your address has not been submitted. Please use the free download button above.";}
 </script>
-
-
-<div class="cart" onclick="openCart()">
-CART
-<span id="cartCount">0</span>
-</div>
-
 </body>
 </html>
-<script>
-const verses = [
-  {
-    ref:"Psalm 46:10",
-    text:"Be still, and know that I am God.",
-    encouragement:"You do not have to solve everything today. Pause, breathe, and remember that God is with you."
-  },
-  {
-    ref:"Isaiah 41:10",
-    text:"Fear not, for I am with you; be not dismayed, for I am your God.",
-    encouragement:"Whatever you are facing, you do not have to face it alone."
-  },
-  {
-    ref:"Jeremiah 29:11",
-    text:"For I know the plans I have for you, declares the Lord, plans for welfare and not for evil, to give you a future and a hope.",
-    encouragement:"Your current season is not the end of your story."
-  },
-  {
-    ref:"Philippians 4:13",
-    text:"I can do all things through Christ who strengthens me.",
-    encouragement:"Ask God for strength for the next step, not every step at once."
-  },
-  {
-    ref:"Psalm 34:18",
-    text:"The Lord is near to the brokenhearted and saves the crushed in spirit.",
-    encouragement:"God is especially near when your heart feels heavy."
-  },
-  {
-    ref:"Proverbs 3:5-6",
-    text:"Trust in the Lord with all your heart, and do not lean on your own understanding.",
-    encouragement:"You can trust God even when you cannot see the whole path."
-  }
-];
-
-function showVerse() {
-  const today = new Date();
-  const start = new Date(today.getFullYear(), 0, 0);
-  const day = Math.floor((today - start) / 86400000);
-  const verse = verses[day % verses.length];
-
-  document.getElementById("verseText").textContent = verse.text;
-  document.getElementById("verseRef").textContent = "— " + verse.ref;
-  document.getElementById("verseEncouragement").textContent = verse.encouragement;
-}
-
-document.addEventListener("DOMContentLoaded", showVerse);
-</script>
-<script>
-const feelingData = {
-  Anxious:{
-    name:"Jehovah Shalom",
-    meaning:"The LORD Is Peace",
-    ref:"Philippians 4:6-7",
-    verse:"Do not be anxious about anything, but in everything by prayer and supplication with thanksgiving let your requests be made known to God.",
-    prayer:"Dear God, Jehovah Shalom, calm my anxious thoughts. Help me release each worry to You and receive Your peace. Guard my heart and mind today. Amen."
-  },
-  Sad:{
-    name:"El Roi",
-    meaning:"The God Who Sees Me",
-    ref:"Psalm 34:18",
-    verse:"The Lord is near to the brokenhearted and saves the crushed in spirit.",
-    prayer:"Dear God, El Roi, meet me in this sadness. Thank You for seeing me and staying close when my heart feels heavy. Comfort me and remind me that I am never alone. Amen."
-  },
-  Lonely:{
-    name:"Immanuel",
-    meaning:"God With Us",
-    ref:"Deuteronomy 31:8",
-    verse:"It is the Lord who goes before you. He will be with you; He will not leave you or forsake you.",
-    prayer:"Dear God, Immanuel, when I feel alone, remind me of Your constant presence. Surround me with healthy love and meaningful connection. Amen."
-  },
-Overwhelmed:{
-    name:"El Shaddai",
-    meaning:"God Almighty",
-    ref:"Matthew 11:28",
-    verse:"Come to me, all who labor and are heavy laden, and I will give you rest.",
-    prayer:"Dear God, El Shaddai, I am carrying more than I can handle. Help me give You what is too heavy for me and focus on one step at a time. Amen."
-  },
-  Thankful:{
-    name:"Jehovah Jireh",
-    meaning:"The LORD Will Provide",
-    ref:"1 Thessalonians 5:18",
-    verse:"Give thanks in all circumstances; for this is the will of God in Christ Jesus for you.",
-    prayer:"Dear God, Jehovah Jireh, thank You for every blessing, big and small. Help me recognize Your provision and keep my heart grateful today. Amen."
-  },
-   Faithful:{
-    name:"Elohim",
-    meaning:"God, Creator and Mighty One",
-    ref:"Hebrews 11:1",
-    verse:"Now faith is the assurance of things hoped for, the conviction of things not seen.",
-    prayer:"Dear God, Elohim, continue growing my faith. Help me trust You even when I cannot see what You are doing. Amen."
-  },
-  Hopeful:{
-    name:"Jehovah Rohi",
-    meaning:"The LORD Is My Shepherd",
-    ref:"Romans 15:13",
-    verse:"May the God of hope fill you with all joy and peace in believing.",
-    prayer:"Dear God, Jehovah Rohi, fill me with hope for what is ahead. Lead me like a shepherd and help me remain faithful in the present. Amen."
-  },
-  Angry:{
-    name:"Adonai",
-    meaning:"Lord and Master",
-    ref:"James 1:19",
-    verse:"Let every person be quick to hear, slow to speak, slow to anger.",
-    prayer:"Dear God, Adonai, help me slow down before I react. Give me wisdom to express what I feel without hurting myself or others. Replace anger with peace. Amen."
-  },
-};  
-function showFeeling(name){
-  const f = feelingData[name];
-  const box = document.getElementById("feelingResult");
-
-  if(!box || !f) return;
-
-  box.hidden = false;
-
-  box.innerHTML =
-    "<h3>" + name + "</h3>" +
-    "<p><strong>" + f.name + " — " + f.meaning + "</strong></p>" +
-    "<div>“" + f.verse + "”<br><strong>— " + f.ref + "</strong></div>" +
-    "<div style='margin-top:15px'><strong>Prayer:</strong><br>" + f.prayer + "</div>";
-
-  box.scrollIntoView({
-    behavior:"smooth",
-    block:"center"
-  });
-}
-function showDailyPrayer(){
-  const box = document.getElementById("dailyPrayerResult");
-  if(!box) return;
-
-  box.hidden = false;
-
-  box.innerHTML =
-    "<h3>Today's Prayer</h3>" +
-    "<p>Dear God, thank You for giving me another day. Fill my heart with Your peace, give me strength for whatever I face, and guide my thoughts, words, and actions. Help me trust You, walk in faith, and remember that I am never alone. Amen.</p>";
-
-  box.scrollIntoView({
-    behavior:"smooth",
-    block:"center"
-  });
-}  
-</script>
